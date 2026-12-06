@@ -1,0 +1,4582 @@
+{
+  "vocabulary": [
+    {
+      "id": "gz-5a-u1-w01",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "read",
+      "phonetic": "/riːd/",
+      "chinese": "朗读；阅读",
+      "englishDefinition": "To look at words and understand them, often saying them out loud.",
+      "example": "I read a story before bed every night.",
+      "image": null,
+      "audioId": "wl-001",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w02",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "loud",
+      "phonetic": "/laʊd/",
+      "chinese": "大声的；喧闹的",
+      "englishDefinition": "Making a lot of sound; not quiet.",
+      "example": "The music at the party is too loud.",
+      "image": null,
+      "audioId": "wl-002",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w03",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "sentence",
+      "phonetic": "/ˈsen.təns/",
+      "chinese": "句子",
+      "englishDefinition": "A group of words that tells a complete idea.",
+      "example": "Please read the first sentence again.",
+      "image": null,
+      "audioId": "wl-003",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w04",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "anything",
+      "phonetic": "/ˈen.i.θɪŋ/",
+      "chinese": "任何事",
+      "englishDefinition": "Any thing at all; we often use it in questions and negative sentences.",
+      "example": "I don't know anything about robots.",
+      "image": null,
+      "audioId": "wl-004",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w05",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "fall",
+      "phonetic": "/fɔːl/",
+      "chinese": "掉落；秋天",
+      "englishDefinition": "To drop down from a higher place to a lower place.",
+      "example": "Leaves fall from the trees in autumn.",
+      "image": null,
+      "audioId": "wl-005",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w06",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "something",
+      "phonetic": "/ˈsʌm.θɪŋ/",
+      "chinese": "某事；某物",
+      "englishDefinition": "A thing that we do not name exactly or do not know exactly.",
+      "example": "I have something interesting to tell you.",
+      "image": null,
+      "audioId": "wl-006",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w07",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "kid",
+      "phonetic": "/kɪd/",
+      "chinese": "小孩",
+      "englishDefinition": "A child; a young boy or girl.",
+      "example": "The kid is playing with his dog.",
+      "image": null,
+      "audioId": "wl-007",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w08",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "bedroom",
+      "phonetic": "/ˈbed.ruːm/",
+      "chinese": "卧室",
+      "englishDefinition": "A room in a home where you sleep.",
+      "example": "My bedroom is small but tidy.",
+      "image": null,
+      "audioId": "wl-008",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w09",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "worry",
+      "phonetic": "/ˈwʌr.i/",
+      "chinese": "担心",
+      "englishDefinition": "To feel nervous or afraid that something bad may happen.",
+      "example": "Don't worry. I can help you.",
+      "image": null,
+      "audioId": "wl-009",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w10",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "few",
+      "phonetic": "/fjuː/",
+      "chinese": "有些；很少",
+      "englishDefinition": "A small number of people or things.",
+      "example": "A few students are reading in the library.",
+      "image": null,
+      "audioId": "wl-010",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-w11",
+      "unitId": "gz-5a-u1",
+      "type": "word",
+      "english": "find",
+      "phonetic": "/faɪnd/",
+      "chinese": "找到；发现",
+      "englishDefinition": "To get back something you lost, or to see something for the first time.",
+      "example": "I can't find my blue pen.",
+      "image": null,
+      "audioId": "wl-011",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w01",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "science",
+      "phonetic": "/ˈsaɪ.əns/",
+      "chinese": "科学",
+      "englishDefinition": "The study of the world and how things work, like plants, stars and machines.",
+      "example": "We have a science lesson on Tuesday.",
+      "image": null,
+      "audioId": "wl-012",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w02",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "fair",
+      "phonetic": "/feə(r)/",
+      "chinese": "（活动）集市；公平的",
+      "englishDefinition": "A fun event where people show things, play games or learn about something.",
+      "example": "Our school has a science fair every year.",
+      "image": null,
+      "audioId": "wl-013",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w03",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "skill",
+      "phonetic": "/skɪl/",
+      "chinese": "技能",
+      "englishDefinition": "Something you can do well because you learned and practised it.",
+      "example": "Reading is a useful skill.",
+      "image": null,
+      "audioId": "wl-014",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w04",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "chance",
+      "phonetic": "/tʃɑːns/",
+      "chinese": "机会",
+      "englishDefinition": "A time when you get to do something you want to do.",
+      "example": "I hope I get a chance to visit the museum.",
+      "image": null,
+      "audioId": "wl-015",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w05",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "become",
+      "phonetic": "/bɪˈkʌm/",
+      "chinese": "成为；变得",
+      "englishDefinition": "To start to be something new or different.",
+      "example": "She wants to become a scientist.",
+      "image": null,
+      "audioId": "wl-016",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w06",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "robot",
+      "phonetic": "/ˈrəʊ.bɒt/",
+      "chinese": "机器人",
+      "englishDefinition": "A machine that can move and do jobs like a person.",
+      "example": "The robot can clean the floor.",
+      "image": null,
+      "audioId": "wl-017",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w07",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "mind",
+      "phonetic": "/maɪnd/",
+      "chinese": "头脑",
+      "englishDefinition": "The part of you that thinks, learns and remembers.",
+      "example": "He has a clever mind.",
+      "image": null,
+      "audioId": "wl-018",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w08",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "wear",
+      "phonetic": "/weə(r)/",
+      "chinese": "穿",
+      "englishDefinition": "To have clothes or shoes on your body.",
+      "example": "I wear my school uniform on weekdays.",
+      "image": null,
+      "audioId": "wl-019",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w09",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "advice",
+      "phonetic": "/ədˈvaɪs/",
+      "chinese": "建议",
+      "englishDefinition": "Ideas you give someone to help them do something well.",
+      "example": "My teacher gave me some good advice.",
+      "image": null,
+      "audioId": "wl-020",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w10",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "besides",
+      "phonetic": "/bɪˈsaɪdz/",
+      "chinese": "此外",
+      "englishDefinition": "A word that means 'also' or 'in addition to'.",
+      "example": "Besides English, I also like maths.",
+      "image": null,
+      "audioId": "wl-021",
+      "difficulty": 3,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w11",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "interesting",
+      "phonetic": "/ˈɪn.tres.tɪŋ/",
+      "chinese": "有趣的",
+      "englishDefinition": "Making you want to know or learn more about something.",
+      "example": "This book is very interesting.",
+      "image": null,
+      "audioId": "wl-022",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w12",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "seem",
+      "phonetic": "/siːm/",
+      "chinese": "似乎，好像",
+      "englishDefinition": "To look or feel like something is true.",
+      "example": "You seem tired today.",
+      "image": null,
+      "audioId": "wl-023",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w13",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "front",
+      "phonetic": "/frʌnt/",
+      "chinese": "前面；正面",
+      "englishDefinition": "The part of something that faces forward, not the back.",
+      "example": "The teacher stands in front of the class.",
+      "image": null,
+      "audioId": "wl-024",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-w14",
+      "unitId": "gz-5a-u2",
+      "type": "word",
+      "english": "win",
+      "phonetic": "/wɪn/",
+      "chinese": "赢得；获胜",
+      "englishDefinition": "To be the best in a game or race; to not lose.",
+      "example": "Our team will win the game.",
+      "image": null,
+      "audioId": "wl-025",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w01",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "ill",
+      "phonetic": "/ɪl/",
+      "chinese": "生病的",
+      "englishDefinition": "Not well; sick, so you may need to stay in bed.",
+      "example": "He is ill and stays in bed.",
+      "image": null,
+      "audioId": "wl-026",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w02",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "bad",
+      "phonetic": "/bæd/",
+      "chinese": "糟糕的；坏的",
+      "englishDefinition": "Not good; making you feel unhappy.",
+      "example": "That's too bad. I'm sorry to hear that.",
+      "image": null,
+      "audioId": "wl-027",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w03",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "pet",
+      "phonetic": "/pet/",
+      "chinese": "宠物",
+      "englishDefinition": "An animal that lives with you at home, like a cat or a dog.",
+      "example": "My pet cat likes sleeping.",
+      "image": null,
+      "audioId": "wl-028",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w04",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "wrong",
+      "phonetic": "/rɒŋ/",
+      "chinese": "错误的",
+      "englishDefinition": "Not correct; not right.",
+      "example": "Your answer is wrong. Try again.",
+      "image": null,
+      "audioId": "wl-029",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w05",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "miss",
+      "phonetic": "/mɪs/",
+      "chinese": "想念；错过",
+      "englishDefinition": "To feel sad because someone you love is far away.",
+      "example": "I miss my grandma very much.",
+      "image": null,
+      "audioId": "wl-030",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w06",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "hometown",
+      "phonetic": "/ˈhəʊm.taʊn/",
+      "chinese": "家乡",
+      "englishDefinition": "The town or city where you were born or grew up.",
+      "example": "My hometown is a small city.",
+      "image": null,
+      "audioId": "wl-031",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w07",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "sad",
+      "phonetic": "/sæd/",
+      "chinese": "悲伤的；难过的",
+      "englishDefinition": "Feeling unhappy, like when you want to cry.",
+      "example": "She feels sad because her dog is lost.",
+      "image": null,
+      "audioId": "wl-032",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w08",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "lose",
+      "phonetic": "/luːz/",
+      "chinese": "输掉",
+      "englishDefinition": "To not win a game, or to not be able to find something.",
+      "example": "Don't lose your keys again.",
+      "image": null,
+      "audioId": "wl-033",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w09",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "believe",
+      "phonetic": "/bɪˈliːv/",
+      "chinese": "相信；认为",
+      "englishDefinition": "To think that something is true or that someone is right.",
+      "example": "I believe you can do it.",
+      "image": null,
+      "audioId": "wl-034",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w10",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "grade",
+      "phonetic": "/ɡreɪd/",
+      "chinese": "成绩；年级",
+      "englishDefinition": "A score for your school work; also your year at school.",
+      "example": "I got a good grade in English.",
+      "image": null,
+      "audioId": "wl-035",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w11",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "difficult",
+      "phonetic": "/ˈdɪf.ɪ.kəlt/",
+      "chinese": "困难的",
+      "englishDefinition": "Not easy to do or to understand.",
+      "example": "This question is difficult for me.",
+      "image": null,
+      "audioId": "wl-036",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w12",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "study",
+      "phonetic": "/ˈstʌd.i/",
+      "chinese": "学习",
+      "englishDefinition": "To spend time learning about something.",
+      "example": "I study English every day.",
+      "image": null,
+      "audioId": "wl-037",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w13",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "understanding",
+      "phonetic": "/ˌʌn.dəˈstæn.dɪŋ/",
+      "chinese": "理解",
+      "englishDefinition": "Knowing what something means or how something works.",
+      "example": "Thank you for your understanding.",
+      "image": null,
+      "audioId": "wl-038",
+      "difficulty": 3,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w14",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "space",
+      "phonetic": "/speɪs/",
+      "chinese": "空间；太空",
+      "englishDefinition": "The empty area around or between things; also the place far above Earth where stars are.",
+      "example": "There is no space for another desk.",
+      "image": null,
+      "audioId": "wl-039",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w15",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "hurt",
+      "phonetic": "/hɜːt/",
+      "chinese": "伤害；受伤",
+      "englishDefinition": "To cause pain to someone, or to feel pain in your body.",
+      "example": "He hurt his leg yesterday.",
+      "image": null,
+      "audioId": "wl-040",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-w16",
+      "unitId": "gz-5a-u3",
+      "type": "word",
+      "english": "very",
+      "phonetic": "/ˈver.i/",
+      "chinese": "非常",
+      "englishDefinition": "A word that makes another word stronger, like 'very good'.",
+      "example": "The story is very funny.",
+      "image": null,
+      "audioId": "wl-041",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w01",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "heavy",
+      "phonetic": "/ˈhev.i/",
+      "chinese": "严重的；沉的",
+      "englishDefinition": "Weighing a lot and hard to lift; also very strong, like heavy rain.",
+      "example": "The box is too heavy for me.",
+      "image": null,
+      "audioId": "wl-042",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w02",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "bring",
+      "phonetic": "/brɪŋ/",
+      "chinese": "带来",
+      "englishDefinition": "To take something with you when you come to a place.",
+      "example": "Please bring your homework here.",
+      "image": null,
+      "audioId": "wl-043",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w03",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "inside",
+      "phonetic": "/ˌɪnˈsaɪd/",
+      "chinese": "在里面",
+      "englishDefinition": "In something, not out of it; in a room or building.",
+      "example": "It is raining. Come inside.",
+      "image": null,
+      "audioId": "wl-044",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w04",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "report",
+      "phonetic": "/rɪˈpɔːt/",
+      "chinese": "报道",
+      "englishDefinition": "A piece of news or writing that tells people what happened.",
+      "example": "I watched a report about the rain.",
+      "image": null,
+      "audioId": "wl-045",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w05",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "follow",
+      "phonetic": "/ˈfɒl.əʊ/",
+      "chinese": "遵循；跟随",
+      "englishDefinition": "To go after someone, or to do what a rule says.",
+      "example": "Follow the rules, please.",
+      "image": null,
+      "audioId": "wl-046",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w06",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "happen",
+      "phonetic": "/ˈhæp.ən/",
+      "chinese": "碰巧；发生",
+      "englishDefinition": "To take place; to become real, often by chance.",
+      "example": "What happened to your hand?",
+      "image": null,
+      "audioId": "wl-047",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w07",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "outside",
+      "phonetic": "/ˌaʊtˈsaɪd/",
+      "chinese": "在外面",
+      "englishDefinition": "Not inside; out in the open air.",
+      "example": "The children are playing outside.",
+      "image": null,
+      "audioId": "wl-048",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w08",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "safe",
+      "phonetic": "/seɪf/",
+      "chinese": "安全的",
+      "englishDefinition": "Not in danger; not likely to be hurt.",
+      "example": "Stay at home and keep safe.",
+      "image": null,
+      "audioId": "wl-049",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w09",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "usually",
+      "phonetic": "/ˈjuː.ʒu.ə.li/",
+      "chinese": "通常",
+      "englishDefinition": "Most of the time; normally.",
+      "example": "I usually get up at seven.",
+      "image": null,
+      "audioId": "wl-050",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-w10",
+      "unitId": "gz-5a-u4",
+      "type": "word",
+      "english": "land",
+      "phonetic": "/lænd/",
+      "chinese": "登陆；土地",
+      "englishDefinition": "To come down to the ground, like a plane or a bird.",
+      "example": "The plane will land in ten minutes.",
+      "image": null,
+      "audioId": "wl-051",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w01",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "low",
+      "phonetic": "/ləʊ/",
+      "chinese": "低的",
+      "englishDefinition": "Not high; near the ground or at a small number.",
+      "example": "The temperature is very low today.",
+      "image": null,
+      "audioId": "wl-052",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w02",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "high",
+      "phonetic": "/haɪ/",
+      "chinese": "高的",
+      "englishDefinition": "Far above the ground or at a big number.",
+      "example": "The kite is flying high.",
+      "image": null,
+      "audioId": "wl-053",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w03",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "degree",
+      "phonetic": "/dɪˈɡriː/",
+      "chinese": "度数",
+      "englishDefinition": "A unit we use to measure how hot or cold something is.",
+      "example": "It is thirty degrees today.",
+      "image": null,
+      "audioId": "wl-054",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w04",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "below",
+      "phonetic": "/bɪˈləʊ/",
+      "chinese": "低于；在……下面",
+      "englishDefinition": "Under something, or lower than a number.",
+      "example": "It is five degrees below zero.",
+      "image": null,
+      "audioId": "wl-055",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w05",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "cap",
+      "phonetic": "/kæp/",
+      "chinese": "帽子",
+      "englishDefinition": "A soft hat with a hard front part, often worn in sports.",
+      "example": "He wears a blue cap.",
+      "image": null,
+      "audioId": "wl-056",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w06",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "skirt",
+      "phonetic": "/skɜːt/",
+      "chinese": "裙子",
+      "englishDefinition": "A piece of clothing for girls that hangs down from the waist.",
+      "example": "Her red skirt is nice.",
+      "image": null,
+      "audioId": "wl-057",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w07",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "pair",
+      "phonetic": "/peə(r)/",
+      "chinese": "条；双",
+      "englishDefinition": "Two things that are the same and used together, like shoes or socks.",
+      "example": "I need a pair of socks.",
+      "image": null,
+      "audioId": "wl-058",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w08",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "shorts",
+      "phonetic": "/ʃɔːts/",
+      "chinese": "短裤",
+      "englishDefinition": "Short trousers that end above the knees.",
+      "example": "I wear shorts in summer.",
+      "image": null,
+      "audioId": "wl-059",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w09",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "cloudy",
+      "phonetic": "/ˈklaʊ.di/",
+      "chinese": "多云的",
+      "englishDefinition": "With many clouds in the sky, not sunny.",
+      "example": "It is cloudy today.",
+      "image": null,
+      "audioId": "wl-060",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w10",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "temperature",
+      "phonetic": "/ˈtem.prə.tʃə(r)/",
+      "chinese": "温度",
+      "englishDefinition": "How hot or cold something is, measured in degrees.",
+      "example": "The temperature is 25 degrees.",
+      "image": null,
+      "audioId": "wl-061",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w11",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "hat",
+      "phonetic": "/hæt/",
+      "chinese": "帽子",
+      "englishDefinition": "Something you wear on your head to keep warm or keep off the sun.",
+      "example": "Put on your hat. It's sunny.",
+      "image": null,
+      "audioId": "wl-062",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w12",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "scarf",
+      "phonetic": "/skɑːf/",
+      "chinese": "围巾",
+      "englishDefinition": "A long piece of cloth you wear around your neck to keep warm.",
+      "example": "She has a warm scarf.",
+      "image": null,
+      "audioId": "wl-063",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w13",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "sunny",
+      "phonetic": "/ˈsʌn.i/",
+      "chinese": "晴朗的",
+      "englishDefinition": "With lots of sunshine and few clouds.",
+      "example": "It is sunny in Guangzhou today.",
+      "image": null,
+      "audioId": "wl-064",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-w14",
+      "unitId": "gz-5a-u5",
+      "type": "word",
+      "english": "may",
+      "phonetic": "/meɪ/",
+      "chinese": "可以；可能",
+      "englishDefinition": "A word we use to say something is possible, like 'It may rain'.",
+      "example": "It may rain tomorrow.",
+      "image": null,
+      "audioId": "wl-065",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w01",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "astronaut",
+      "phonetic": "/ˈæs.trə.nɔːt/",
+      "chinese": "航天员",
+      "englishDefinition": "A person who travels and works in space.",
+      "example": "The astronaut is walking in space.",
+      "image": null,
+      "audioId": "wl-066",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w02",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "farm",
+      "phonetic": "/fɑːm/",
+      "chinese": "农场",
+      "englishDefinition": "A place where people grow food or keep animals.",
+      "example": "My uncle has a big farm.",
+      "image": null,
+      "audioId": "wl-067",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w03",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "travel",
+      "phonetic": "/ˈtræv.əl/",
+      "chinese": "旅行",
+      "englishDefinition": "To go from one place to another, often far away.",
+      "example": "I will travel to Beijing.",
+      "image": null,
+      "audioId": "wl-068",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w04",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "country",
+      "phonetic": "/ˈkʌn.tri/",
+      "chinese": "国家",
+      "englishDefinition": "A land with its own people and government, like China.",
+      "example": "China is a great country.",
+      "image": null,
+      "audioId": "wl-069",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w05",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "future",
+      "phonetic": "/ˈfjuː.tʃə(r)/",
+      "chinese": "将来的；未来",
+      "englishDefinition": "The time that has not happened yet; tomorrow and after.",
+      "example": "I want to be a doctor in the future.",
+      "image": null,
+      "audioId": "wl-070",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w06",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "bag",
+      "phonetic": "/bæɡ/",
+      "chinese": "包；袋",
+      "englishDefinition": "Something you use to carry your books or other things in.",
+      "example": "My bag is full of books.",
+      "image": null,
+      "audioId": "wl-071",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w07",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "moon",
+      "phonetic": "/muːn/",
+      "chinese": "月亮；月球",
+      "englishDefinition": "The round bright object that moves around Earth in the night sky.",
+      "example": "The moon is bright tonight.",
+      "image": null,
+      "audioId": "wl-072",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w08",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "life",
+      "phonetic": "/laɪf/",
+      "chinese": "生活；生命",
+      "englishDefinition": "The way a person, animal or plant lives; being alive.",
+      "example": "Life in the city is busy.",
+      "image": null,
+      "audioId": "wl-073",
+      "difficulty": 2,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w09",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "Earth",
+      "phonetic": "/ɜːθ/",
+      "chinese": "地球",
+      "englishDefinition": "The planet we live on.",
+      "example": "The Earth goes around the sun.",
+      "image": null,
+      "audioId": "wl-074",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w10",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "hotel",
+      "phonetic": "/həʊˈtel/",
+      "chinese": "酒店",
+      "englishDefinition": "A place where travellers pay money to sleep for the night.",
+      "example": "We stayed in a nice hotel.",
+      "image": null,
+      "audioId": "wl-075",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w11",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "photo",
+      "phonetic": "/ˈfəʊ.təʊ/",
+      "chinese": "照片",
+      "englishDefinition": "A picture made with a camera.",
+      "example": "This is a photo of my family.",
+      "image": null,
+      "audioId": "wl-076",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-w12",
+      "unitId": "gz-5a-u6",
+      "type": "word",
+      "english": "ride",
+      "phonetic": "/raɪd/",
+      "chinese": "旅途；骑",
+      "englishDefinition": "To sit on a bike or a horse and make it move; also the trip you take.",
+      "example": "I ride my bike to school.",
+      "image": null,
+      "audioId": "wl-077",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w01",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "draw",
+      "phonetic": "/drɔː/",
+      "chinese": "画",
+      "englishDefinition": "To make a picture with a pencil, pen or crayon.",
+      "example": "I like to draw animals.",
+      "image": null,
+      "audioId": "wl-078",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w02",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "cut",
+      "phonetic": "/kʌt/",
+      "chinese": "切；割",
+      "englishDefinition": "To divide something into pieces with scissors or a knife.",
+      "example": "Cut the paper with scissors.",
+      "image": null,
+      "audioId": "wl-079",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w03",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "along",
+      "phonetic": "/əˈlɒŋ/",
+      "chinese": "沿着",
+      "englishDefinition": "From one end of something to the other, following its line.",
+      "example": "Walk along the river.",
+      "image": null,
+      "audioId": "wl-080",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w04",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "feeder",
+      "phonetic": "/ˈfiː.də(r)/",
+      "chinese": "喂食器",
+      "englishDefinition": "A thing that holds food for birds or other animals.",
+      "example": "The bird feeder is full of food.",
+      "image": null,
+      "audioId": "wl-081",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w05",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "bottle",
+      "phonetic": "/ˈbɒt.əl/",
+      "chinese": "瓶子",
+      "englishDefinition": "A container for drinks, usually made of glass or plastic.",
+      "example": "There is some water in the bottle.",
+      "image": null,
+      "audioId": "wl-082",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w06",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "plastic",
+      "phonetic": "/ˈplæs.tɪk/",
+      "chinese": "塑料的",
+      "englishDefinition": "A light, man-made material used to make bottles, toys and many things.",
+      "example": "This toy is made of plastic.",
+      "image": null,
+      "audioId": "wl-083",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w07",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "hole",
+      "phonetic": "/həʊl/",
+      "chinese": "洞",
+      "englishDefinition": "An opening or empty space in something.",
+      "example": "There is a hole in my sock.",
+      "image": null,
+      "audioId": "wl-084",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w08",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "dry",
+      "phonetic": "/draɪ/",
+      "chinese": "干燥的",
+      "englishDefinition": "Not wet; with no water in or on it.",
+      "example": "The clothes are dry now.",
+      "image": null,
+      "audioId": "wl-085",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w09",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "windy",
+      "phonetic": "/ˈwɪn.di/",
+      "chinese": "多风的",
+      "englishDefinition": "With a lot of wind blowing.",
+      "example": "It is windy today. Let's fly a kite.",
+      "image": null,
+      "audioId": "wl-086",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w10",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "glue",
+      "phonetic": "/ɡluː/",
+      "chinese": "黏合；胶水",
+      "englishDefinition": "A sticky thing we use to join two things together.",
+      "example": "Use some glue to stick the photo.",
+      "image": null,
+      "audioId": "wl-087",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-w11",
+      "unitId": "gz-5a-u7",
+      "type": "word",
+      "english": "plate",
+      "phonetic": "/pleɪt/",
+      "chinese": "盘子",
+      "englishDefinition": "A flat, round dish we put food on.",
+      "example": "There is some fruit on the plate.",
+      "image": null,
+      "audioId": "wl-088",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w01",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "camp",
+      "phonetic": "/kæmp/",
+      "chinese": "露营",
+      "englishDefinition": "To sleep outside in a tent; also the place with tents.",
+      "example": "We camp by the lake.",
+      "image": null,
+      "audioId": "wl-089",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w02",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "hike",
+      "phonetic": "/haɪk/",
+      "chinese": "远足",
+      "englishDefinition": "To take a long walk in the countryside or in the hills.",
+      "example": "We hike in the hills on Sunday.",
+      "image": null,
+      "audioId": "wl-090",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w03",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "hill",
+      "phonetic": "/hɪl/",
+      "chinese": "小山",
+      "englishDefinition": "A small mountain; high land that is easy to climb.",
+      "example": "There is a small house on the hill.",
+      "image": null,
+      "audioId": "wl-091",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w04",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "local",
+      "phonetic": "/ˈləʊ.kəl/",
+      "chinese": "当地的",
+      "englishDefinition": "Of the place near where you are or where you live.",
+      "example": "The local food is delicious.",
+      "image": null,
+      "audioId": "wl-092",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w05",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "river",
+      "phonetic": "/ˈrɪv.ə(r)/",
+      "chinese": "河",
+      "englishDefinition": "A long stream of water that flows to the sea.",
+      "example": "The river is long and clean.",
+      "image": null,
+      "audioId": "wl-093",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w06",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "forest",
+      "phonetic": "/ˈfɒr.ɪst/",
+      "chinese": "森林",
+      "englishDefinition": "A large place with many trees growing close together.",
+      "example": "Many animals live in the forest.",
+      "image": null,
+      "audioId": "wl-094",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w07",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "deep",
+      "phonetic": "/diːp/",
+      "chinese": "深的",
+      "englishDefinition": "Going a long way down; not shallow.",
+      "example": "The lake is very deep.",
+      "image": null,
+      "audioId": "wl-095",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w08",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "bowl",
+      "phonetic": "/bəʊl/",
+      "chinese": "碗；盆",
+      "englishDefinition": "A round, deep dish we use for rice, soup or noodles.",
+      "example": "I have a bowl of rice for lunch.",
+      "image": null,
+      "audioId": "wl-096",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w09",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "rope",
+      "phonetic": "/rəʊp/",
+      "chinese": "绳子",
+      "englishDefinition": "A long, thick, strong string.",
+      "example": "The rope is very strong.",
+      "image": null,
+      "audioId": "wl-097",
+      "difficulty": 1,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w10",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "pen",
+      "phonetic": "/pen/",
+      "chinese": "钢笔",
+      "englishDefinition": "A tool we use to write with ink.",
+      "example": "This pen writes well.",
+      "image": null,
+      "audioId": "wl-098",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-re-w11",
+      "unitId": "gz-5a-re",
+      "type": "word",
+      "english": "glass",
+      "phonetic": "/ɡlɑːs/",
+      "chinese": "玻璃",
+      "englishDefinition": "A hard, clear material you can see through; windows are made of it.",
+      "example": "The window is made of glass.",
+      "image": null,
+      "audioId": "wl-099",
+      "difficulty": 1,
+      "tags": [
+        "level2",
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "definition",
+        "match",
+        "spell"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c01",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "learn words in chunks",
+      "phonetic": null,
+      "chinese": "用语块学习单词",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-100",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c02",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "use pictures",
+      "phonetic": null,
+      "chinese": "用图片",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-101",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c03",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "look them up in the dictionary",
+      "phonetic": null,
+      "chinese": "查字典",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-102",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c04",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "make stories/jokes",
+      "phonetic": null,
+      "chinese": "编故事/笑话",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-103",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c05",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "practise with others",
+      "phonetic": null,
+      "chinese": "和其他人一起练习",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-104",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c06",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "read them out loud",
+      "phonetic": null,
+      "chinese": "大声朗读",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-105",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c07",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "make word cards with pictures",
+      "phonetic": null,
+      "chinese": "制作有图片的单词卡",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-106",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c08",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "put chunks together",
+      "phonetic": null,
+      "chinese": "把语块放在一起",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-107",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c09",
+      "unitId": "gz-5a-u1",
+      "type": "chunk",
+      "english": "keep in mind",
+      "phonetic": null,
+      "chinese": "记住",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-108",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c10",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "How do you learn English words?",
+      "phonetic": null,
+      "chinese": "你是如何学习英文单词的？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-109",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c11",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "I like to learn words in chunks.",
+      "phonetic": null,
+      "chinese": "我喜欢用语块学习单词。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-110",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c12",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "Every time I ...",
+      "phonetic": null,
+      "chinese": "每次我……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-111",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c13",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "I find it useful to ...",
+      "phonetic": null,
+      "chinese": "我发现……很有用。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-112",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c14",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "What should I do?",
+      "phonetic": null,
+      "chinese": "我应该怎么做？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-113",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c15",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "It helps me to ...",
+      "phonetic": null,
+      "chinese": "它帮助我……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-114",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c16",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "What do you mean?",
+      "phonetic": null,
+      "chinese": "你说的是什么意思？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-115",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c17",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "What is a ...?",
+      "phonetic": null,
+      "chinese": "……是什么？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-116",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u1-c18",
+      "unitId": "gz-5a-u1",
+      "type": "sentenceStem",
+      "english": "What does ... mean?",
+      "phonetic": null,
+      "chinese": "……是什么意思？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-117",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c01",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "a science club",
+      "phonetic": null,
+      "chinese": "一个科学社团",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-118",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c02",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "a dance club",
+      "phonetic": null,
+      "chinese": "一个舞蹈社团",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-119",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c03",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "a football club",
+      "phonetic": null,
+      "chinese": "一个足球社团",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-120",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c04",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "a speech club",
+      "phonetic": null,
+      "chinese": "一个演讲社团",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-121",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c05",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "have better writing and speaking skills",
+      "phonetic": null,
+      "chinese": "掌握更好的写作和表达技巧",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-122",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c06",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "try new things",
+      "phonetic": null,
+      "chinese": "尝试新事物",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-123",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c07",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "make more friends",
+      "phonetic": null,
+      "chinese": "交更多的朋友",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-124",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c08",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "share my ideas",
+      "phonetic": null,
+      "chinese": "分享我的观点",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-125",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c09",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "grow taller and stronger",
+      "phonetic": null,
+      "chinese": "长得更高更壮",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-126",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c10",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "a chance to ...",
+      "phonetic": null,
+      "chinese": "一个……的机会",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-127",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c11",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "make you look cool",
+      "phonetic": null,
+      "chinese": "让你看起来很酷",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-128",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c12",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "as well",
+      "phonetic": null,
+      "chinese": "也",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-129",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c13",
+      "unitId": "gz-5a-u2",
+      "type": "chunk",
+      "english": "be good at it",
+      "phonetic": null,
+      "chinese": "很擅长这件事",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-130",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c14",
+      "unitId": "gz-5a-u2",
+      "type": "sentenceStem",
+      "english": "Any advice?",
+      "phonetic": null,
+      "chinese": "有什么建议吗？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-131",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c15",
+      "unitId": "gz-5a-u2",
+      "type": "sentenceStem",
+      "english": "Are you going to ...?",
+      "phonetic": null,
+      "chinese": "你要去……吗？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-132",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c16",
+      "unitId": "gz-5a-u2",
+      "type": "sentenceStem",
+      "english": "Yes, I am.",
+      "phonetic": null,
+      "chinese": "是的，我要去。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-133",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c17",
+      "unitId": "gz-5a-u2",
+      "type": "sentenceStem",
+      "english": "Which club are you going to join?",
+      "phonetic": null,
+      "chinese": "你要参加哪个社团？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-134",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c18",
+      "unitId": "gz-5a-u2",
+      "type": "sentenceStem",
+      "english": "I'm going to join ...",
+      "phonetic": null,
+      "chinese": "我要加入……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-135",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c19",
+      "unitId": "gz-5a-u2",
+      "type": "sentenceStem",
+      "english": "What about you?",
+      "phonetic": null,
+      "chinese": "你呢？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-136",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u2-c20",
+      "unitId": "gz-5a-u2",
+      "type": "sentenceStem",
+      "english": "... club can help you ...",
+      "phonetic": null,
+      "chinese": "……社团可以帮助你……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-137",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c01",
+      "unitId": "gz-5a-u3",
+      "type": "chunk",
+      "english": "lose the game",
+      "phonetic": null,
+      "chinese": "输了比赛",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-138",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c02",
+      "unitId": "gz-5a-u3",
+      "type": "chunk",
+      "english": "so difficult",
+      "phonetic": null,
+      "chinese": "太难了",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-139",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c03",
+      "unitId": "gz-5a-u3",
+      "type": "chunk",
+      "english": "give up",
+      "phonetic": null,
+      "chinese": "放弃",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-140",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c04",
+      "unitId": "gz-5a-u3",
+      "type": "chunk",
+      "english": "study together",
+      "phonetic": null,
+      "chinese": "一起学习",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-141",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c05",
+      "unitId": "gz-5a-u3",
+      "type": "chunk",
+      "english": "get some food",
+      "phonetic": null,
+      "chinese": "吃点东西",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-142",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c06",
+      "unitId": "gz-5a-u3",
+      "type": "chunk",
+      "english": "sorry to hear that",
+      "phonetic": null,
+      "chinese": "听到这个消息很难过",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-143",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c07",
+      "unitId": "gz-5a-u3",
+      "type": "chunk",
+      "english": "from time to time",
+      "phonetic": null,
+      "chinese": "时不时地",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-144",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c08",
+      "unitId": "gz-5a-u3",
+      "type": "chunk",
+      "english": "hang out",
+      "phonetic": null,
+      "chinese": "闲逛",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-145",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c09",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "That must be hard.",
+      "phonetic": null,
+      "chinese": "那一定很难。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-146",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c10",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "I'm here if you want to talk.",
+      "phonetic": null,
+      "chinese": "你想聊聊的话，我就在这里。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-147",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c11",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "I know how you feel.",
+      "phonetic": null,
+      "chinese": "我明白你的感受。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-148",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c12",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "It's okay to feel sad.",
+      "phonetic": null,
+      "chinese": "感到悲伤是正常的。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-149",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c13",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "What's wrong?",
+      "phonetic": null,
+      "chinese": "怎么了？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-150",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c14",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "Do you want to talk about it?",
+      "phonetic": null,
+      "chinese": "你想聊聊吗？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-151",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c15",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "How are you feeling now?",
+      "phonetic": null,
+      "chinese": "你现在感觉怎么样？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-152",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c16",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "Is everything all right?",
+      "phonetic": null,
+      "chinese": "一切都好吗？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-153",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c17",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "Thanks for asking.",
+      "phonetic": null,
+      "chinese": "谢谢关心。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-154",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u3-c18",
+      "unitId": "gz-5a-u3",
+      "type": "sentenceStem",
+      "english": "I feel better now.",
+      "phonetic": null,
+      "chinese": "我现在感觉好多了。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-155",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c01",
+      "unitId": "gz-5a-u4",
+      "type": "chunk",
+      "english": "heavy rain",
+      "phonetic": null,
+      "chinese": "大雨",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-156",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c02",
+      "unitId": "gz-5a-u4",
+      "type": "chunk",
+      "english": "stay away from trees",
+      "phonetic": null,
+      "chinese": "远离树木",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-157",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c03",
+      "unitId": "gz-5a-u4",
+      "type": "chunk",
+      "english": "turn off the lights",
+      "phonetic": null,
+      "chinese": "关灯",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-158",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c04",
+      "unitId": "gz-5a-u4",
+      "type": "chunk",
+      "english": "wear a colourful raincoat",
+      "phonetic": null,
+      "chinese": "穿彩色的雨衣",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-159",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c05",
+      "unitId": "gz-5a-u4",
+      "type": "chunk",
+      "english": "bring everything inside",
+      "phonetic": null,
+      "chinese": "把所有东西都拿到室内",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-160",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c06",
+      "unitId": "gz-5a-u4",
+      "type": "chunk",
+      "english": "watch your step",
+      "phonetic": null,
+      "chinese": "注意脚下",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-161",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c07",
+      "unitId": "gz-5a-u4",
+      "type": "chunk",
+      "english": "stay indoors",
+      "phonetic": null,
+      "chinese": "待在室内",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-162",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c08",
+      "unitId": "gz-5a-u4",
+      "type": "chunk",
+      "english": "keep safe",
+      "phonetic": null,
+      "chinese": "保持安全",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-163",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c09",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "What will you do?",
+      "phonetic": null,
+      "chinese": "你会做什么？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-164",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c10",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "I will ...",
+      "phonetic": null,
+      "chinese": "我会……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-165",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c11",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "What should we do to keep safe at home?",
+      "phonetic": null,
+      "chinese": "我们在家要怎么做才能保证安全？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-166",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c12",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "What about outdoors?",
+      "phonetic": null,
+      "chinese": "在户外该怎么办呢？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-167",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c13",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "A typhoon is coming/landing.",
+      "phonetic": null,
+      "chinese": "台风即将来临/登陆。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-168",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c14",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "Please remember to ...",
+      "phonetic": null,
+      "chinese": "请记得……（做某事）。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-169",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c15",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "... is better than ...",
+      "phonetic": null,
+      "chinese": "……比……好。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-170",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c16",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "Make sure ...",
+      "phonetic": null,
+      "chinese": "确保……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-171",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c17",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "If you happen to ...",
+      "phonetic": null,
+      "chinese": "如果你碰巧……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-172",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u4-c18",
+      "unitId": "gz-5a-u4",
+      "type": "sentenceStem",
+      "english": "You'll need/want to ...",
+      "phonetic": null,
+      "chinese": "你将需要……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-173",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c01",
+      "unitId": "gz-5a-u5",
+      "type": "chunk",
+      "english": "ten degrees below zero",
+      "phonetic": null,
+      "chinese": "零下10摄氏度",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-174",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c02",
+      "unitId": "gz-5a-u5",
+      "type": "chunk",
+      "english": "a lot of clothes",
+      "phonetic": null,
+      "chinese": "许多衣服",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-175",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c03",
+      "unitId": "gz-5a-u5",
+      "type": "chunk",
+      "english": "a pair of warm shoes",
+      "phonetic": null,
+      "chinese": "一双保暖的鞋",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-176",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c04",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "It will be ... degree(s) on Friday.",
+      "phonetic": null,
+      "chinese": "周五的气温会是……摄氏度。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-177",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c05",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "I'll need warm clothes, such as ...",
+      "phonetic": null,
+      "chinese": "我需要保暖的衣服，比如……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-178",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c06",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "You'd better take ... with you.",
+      "phonetic": null,
+      "chinese": "你最好带上……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-179",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c07",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "Will I need ...?",
+      "phonetic": null,
+      "chinese": "我需要……吗？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-180",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c08",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "Yes, you will. / No, you won't.",
+      "phonetic": null,
+      "chinese": "是的，你需要。/ 不，你不需要。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-181",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c09",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "Hello, this is ... May I speak to ...?",
+      "phonetic": null,
+      "chinese": "你好，我是……。我能和……通话吗？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-182",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c10",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "Hey, it's ...",
+      "phonetic": null,
+      "chinese": "你好，我是……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-183",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c11",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "Hey, ... How are you?",
+      "phonetic": null,
+      "chinese": "嘿，……。你还好吗？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-184",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c12",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "I'm calling to ask ...",
+      "phonetic": null,
+      "chinese": "我打电话来是想问……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-185",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u5-c13",
+      "unitId": "gz-5a-u5",
+      "type": "sentenceStem",
+      "english": "I'm good. Oh, for that ...",
+      "phonetic": null,
+      "chinese": "我很好。哦，那件事……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-186",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c01",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "go on a spacewalk",
+      "phonetic": null,
+      "chinese": "太空行走",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-187",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c02",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "watch the sunrise",
+      "phonetic": null,
+      "chinese": "看日出",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-188",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c03",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "work with a space robot",
+      "phonetic": null,
+      "chinese": "与太空机器人一起工作",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-189",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c04",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "talk to astronauts",
+      "phonetic": null,
+      "chinese": "与航天员交谈",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-190",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c05",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "try space food and drinks",
+      "phonetic": null,
+      "chinese": "品尝太空食品和饮料",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-191",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c06",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "visit the space farm",
+      "phonetic": null,
+      "chinese": "参观太空农场",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-192",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c07",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "a space trip",
+      "phonetic": null,
+      "chinese": "一次太空之旅",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-193",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c08",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "the moon and the stars",
+      "phonetic": null,
+      "chinese": "月亮和繁星",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-194",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c09",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "the difference between ... and ...",
+      "phonetic": null,
+      "chinese": "……和……的区别",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-195",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c10",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "check in",
+      "phonetic": null,
+      "chinese": "登记入住",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-196",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c11",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "take photos of Earth",
+      "phonetic": null,
+      "chinese": "拍摄地球的照片",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-197",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c12",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "take a ride on a spaceship",
+      "phonetic": null,
+      "chinese": "乘坐宇宙飞船",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-198",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c13",
+      "unitId": "gz-5a-u6",
+      "type": "chunk",
+      "english": "live like an astronaut",
+      "phonetic": null,
+      "chinese": "像航天员一样生活",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-199",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c14",
+      "unitId": "gz-5a-u6",
+      "type": "sentenceStem",
+      "english": "You'll see ...",
+      "phonetic": null,
+      "chinese": "你将看到……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-200",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c15",
+      "unitId": "gz-5a-u6",
+      "type": "sentenceStem",
+      "english": "You'll get to ...",
+      "phonetic": null,
+      "chinese": "你将可以……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-201",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c16",
+      "unitId": "gz-5a-u6",
+      "type": "sentenceStem",
+      "english": "You can ...",
+      "phonetic": null,
+      "chinese": "你可以……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-202",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c17",
+      "unitId": "gz-5a-u6",
+      "type": "sentenceStem",
+      "english": "We can ... (in) ... However, we can't do that (in) ...",
+      "phonetic": null,
+      "chinese": "我们可以在……（地点）……（做某事）。然而，我们不能在……（地点）那么做。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-203",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u6-c18",
+      "unitId": "gz-5a-u6",
+      "type": "sentenceStem",
+      "english": "We can ... both (in) ... and (in) ...",
+      "phonetic": null,
+      "chinese": "我们在……和……都可以……（做某事）。",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-204",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c01",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "make a bird feeder",
+      "phonetic": null,
+      "chinese": "做一个喂鸟器",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-205",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c02",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "draw cutting lines",
+      "phonetic": null,
+      "chinese": "绘制切割线",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-206",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c03",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "put food inside",
+      "phonetic": null,
+      "chinese": "把食物放进去",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-207",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c04",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "place it in a tree",
+      "phonetic": null,
+      "chinese": "把它放在树上",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-208",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c05",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "cut along the lines",
+      "phonetic": null,
+      "chinese": "沿着线剪切",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-209",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c06",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "a used plastic bottle",
+      "phonetic": null,
+      "chinese": "一个用过的塑料瓶",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-210",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c07",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "keep food dry",
+      "phonetic": null,
+      "chinese": "保持食物干燥",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-211",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c08",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "stay still on windy days",
+      "phonetic": null,
+      "chinese": "在大风天保持不动",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-212",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c09",
+      "unitId": "gz-5a-u7",
+      "type": "chunk",
+      "english": "last for weeks",
+      "phonetic": null,
+      "chinese": "持续数周",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-213",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c10",
+      "unitId": "gz-5a-u7",
+      "type": "sentenceStem",
+      "english": "I will first ...",
+      "phonetic": null,
+      "chinese": "我将首先……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-214",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c11",
+      "unitId": "gz-5a-u7",
+      "type": "sentenceStem",
+      "english": "Next, I will need to ...",
+      "phonetic": null,
+      "chinese": "接下来，我将需要……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-215",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c12",
+      "unitId": "gz-5a-u7",
+      "type": "sentenceStem",
+      "english": "Then, I'll just ...",
+      "phonetic": null,
+      "chinese": "然后，我将……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-216",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c13",
+      "unitId": "gz-5a-u7",
+      "type": "sentenceStem",
+      "english": "Finally, ...",
+      "phonetic": null,
+      "chinese": "最后，……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-217",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-u7-c14",
+      "unitId": "gz-5a-u7",
+      "type": "sentenceStem",
+      "english": "What do you think of this bird feeder?",
+      "phonetic": null,
+      "chinese": "你觉得这个喂鸟器怎么样？",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-218",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c01",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "watch out for ...",
+      "phonetic": null,
+      "chinese": "小心……",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-219",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c02",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "find an old potato",
+      "phonetic": null,
+      "chinese": "找一个老土豆",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-220",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c03",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "put it into the soil",
+      "phonetic": null,
+      "chinese": "放进土里",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-221",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c04",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "water the plant",
+      "phonetic": null,
+      "chinese": "给植物浇水",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-222",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c05",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "put it under the sunlight",
+      "phonetic": null,
+      "chinese": "把它放在阳光下",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-223",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c06",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "cut it in half",
+      "phonetic": null,
+      "chinese": "把它对半切开",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-224",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c07",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "look for the eyes",
+      "phonetic": null,
+      "chinese": "找到出芽点",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-225",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c08",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "a plastic bag",
+      "phonetic": null,
+      "chinese": "一个塑料袋",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-226",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    },
+    {
+      "id": "gz-5a-re-c09",
+      "unitId": "gz-5a-re",
+      "type": "chunk",
+      "english": "a glass bottle",
+      "phonetic": null,
+      "chinese": "一个玻璃瓶",
+      "englishDefinition": null,
+      "example": null,
+      "image": null,
+      "audioId": "cs-227",
+      "difficulty": 2,
+      "tags": [
+        "textbook"
+      ],
+      "supportedQuestionTypes": [
+        "match"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "note": "每日学习计划模板。学习周期、词汇分组与每日题量均可在此调整，核心程序不硬编码。",
+  "dailyNewCount": 8,
+  "dailyNewCountMin": 8,
+  "dailyNewCountMax": 10,
+  "estimatedMinutesPerWord": 1.5,
+  "levels": [
+    {
+      "level": 1,
+      "key": "listen",
+      "name": "耳朵热身站",
+      "nameEn": "Listen & Repeat"
+    },
+    {
+      "level": 2,
+      "key": "match",
+      "name": "单词连连看",
+      "nameEn": "Match & Connect"
+    },
+    {
+      "level": 3,
+      "key": "spell",
+      "name": "字母修理铺",
+      "nameEn": "Spell & Build"
+    },
+    {
+      "level": 4,
+      "key": "guess",
+      "name": "英语小侦探",
+      "nameEn": "English to English"
+    },
+    {
+      "level": 5,
+      "key": "challenge",
+      "name": "记忆大挑战",
+      "nameEn": "Final Challenge"
+    },
+    {
+      "level": 6,
+      "key": "sentence",
+      "name": "句型拼拼乐",
+      "nameEn": "Sentence Builder"
+    }
+  ],
+  "templates": [
+    {
+      "id": "default-7day",
+      "label": "7天学习周期",
+      "days": [
+        {
+          "day": 1,
+          "focus": "new",
+          "group": 1,
+          "label": "第一组新词汇"
+        },
+        {
+          "day": 2,
+          "focus": "new+review",
+          "group": 2,
+          "label": "第二组新词汇 + 到期复习"
+        },
+        {
+          "day": 3,
+          "focus": "new+review",
+          "group": 3,
+          "label": "第三组新词汇 + 到期复习"
+        },
+        {
+          "day": 4,
+          "focus": "chunks",
+          "label": "重点短语及语块"
+        },
+        {
+          "day": 5,
+          "focus": "sentenceStems",
+          "label": "重点句型"
+        },
+        {
+          "day": 6,
+          "focus": "weak",
+          "label": "错词及薄弱词汇强化"
+        },
+        {
+          "day": 7,
+          "focus": "challenge",
+          "label": "单元综合挑战"
+        }
+      ]
+    }
+  ],
+  "review": {
+    "intervals": [
+      1,
+      3,
+      7,
+      14
+    ],
+    "note": "首次学习后次日复习；跨日期正确复习后依次延长；复习错误回到次日。稳定掌握需跨学习日多次正确主动回忆。",
+    "stableStreakDays": 3
+  }
+}

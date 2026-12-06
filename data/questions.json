@@ -1,0 +1,2975 @@
+{
+  "note": "教材单元题目由教研根据教材词汇表编写（英文释义/例句为教学编写内容，非教材原文）。选项由程序随机排列，按ID/文本判定答案。",
+  "questions": [
+    {
+      "id": "q-gz-5a-u1-w01-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To look at words and understand them, often saying them out loud.",
+      "options": [
+        "gz-5a-u1-w01",
+        "gz-5a-u1-w11",
+        "gz-5a-u1-w04",
+        "gz-5a-u1-w02"
+      ],
+      "answer": "gz-5a-u1-w01",
+      "explain": "read：朗读；阅读。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w01-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "read",
+      "options": [
+        "To get back something you lost, or to see something for the first time.",
+        "Any thing at all; we often use it in questions and negative sentences.",
+        "Making a lot of sound; not quiet.",
+        "To look at words and understand them, often saying them out loud."
+      ],
+      "answer": "To look at words and understand them, often saying them out loud.",
+      "explain": "read：朗读；阅读。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w02-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Making a lot of sound; not quiet.",
+      "options": [
+        "gz-5a-u1-w04",
+        "gz-5a-u1-w02",
+        "gz-5a-u1-w03",
+        "gz-5a-u1-w08"
+      ],
+      "answer": "gz-5a-u1-w02",
+      "explain": "loud：大声的；喧闹的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w02-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "loud",
+      "options": [
+        "A group of words that tells a complete idea.",
+        "Making a lot of sound; not quiet.",
+        "Any thing at all; we often use it in questions and negative sentences.",
+        "A room in a home where you sleep."
+      ],
+      "answer": "Making a lot of sound; not quiet.",
+      "explain": "loud：大声的；喧闹的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w03-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A group of words that tells a complete idea.",
+      "options": [
+        "gz-5a-u1-w03",
+        "gz-5a-u1-w09",
+        "gz-5a-u1-w06",
+        "gz-5a-u1-w10"
+      ],
+      "answer": "gz-5a-u1-w03",
+      "explain": "sentence：句子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w03-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "sentence",
+      "options": [
+        "To feel nervous or afraid that something bad may happen.",
+        "A thing that we do not name exactly or do not know exactly.",
+        "A small number of people or things.",
+        "A group of words that tells a complete idea."
+      ],
+      "answer": "A group of words that tells a complete idea.",
+      "explain": "sentence：句子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w04-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Any thing at all; we often use it in questions and negative sentences.",
+      "options": [
+        "gz-5a-u1-w09",
+        "gz-5a-u1-w01",
+        "gz-5a-u1-w04",
+        "gz-5a-u1-w11"
+      ],
+      "answer": "gz-5a-u1-w04",
+      "explain": "anything：任何事。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w04-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "anything",
+      "options": [
+        "Any thing at all; we often use it in questions and negative sentences.",
+        "To look at words and understand them, often saying them out loud.",
+        "To get back something you lost, or to see something for the first time.",
+        "To feel nervous or afraid that something bad may happen."
+      ],
+      "answer": "Any thing at all; we often use it in questions and negative sentences.",
+      "explain": "anything：任何事。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w05-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To drop down from a higher place to a lower place.",
+      "options": [
+        "gz-5a-u1-w06",
+        "gz-5a-u1-w07",
+        "gz-5a-u1-w05",
+        "gz-5a-u1-w11"
+      ],
+      "answer": "gz-5a-u1-w05",
+      "explain": "fall：掉落；秋天。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w05-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "fall",
+      "options": [
+        "A thing that we do not name exactly or do not know exactly.",
+        "A child; a young boy or girl.",
+        "To drop down from a higher place to a lower place.",
+        "To get back something you lost, or to see something for the first time."
+      ],
+      "answer": "To drop down from a higher place to a lower place.",
+      "explain": "fall：掉落；秋天。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w06-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A thing that we do not name exactly or do not know exactly.",
+      "options": [
+        "gz-5a-u1-w06",
+        "gz-5a-u1-w02",
+        "gz-5a-u1-w07",
+        "gz-5a-u1-w05"
+      ],
+      "answer": "gz-5a-u1-w06",
+      "explain": "something：某事；某物。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w06-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "something",
+      "options": [
+        "To drop down from a higher place to a lower place.",
+        "A thing that we do not name exactly or do not know exactly.",
+        "Making a lot of sound; not quiet.",
+        "A child; a young boy or girl."
+      ],
+      "answer": "A thing that we do not name exactly or do not know exactly.",
+      "explain": "something：某事；某物。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w07-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A child; a young boy or girl.",
+      "options": [
+        "gz-5a-u1-w02",
+        "gz-5a-u1-w01",
+        "gz-5a-u1-w07",
+        "gz-5a-u1-w09"
+      ],
+      "answer": "gz-5a-u1-w07",
+      "explain": "kid：小孩。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w07-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "kid",
+      "options": [
+        "To look at words and understand them, often saying them out loud.",
+        "Making a lot of sound; not quiet.",
+        "To feel nervous or afraid that something bad may happen.",
+        "A child; a young boy or girl."
+      ],
+      "answer": "A child; a young boy or girl.",
+      "explain": "kid：小孩。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w08-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A room in a home where you sleep.",
+      "options": [
+        "gz-5a-u1-w03",
+        "gz-5a-u1-w08",
+        "gz-5a-u1-w09",
+        "gz-5a-u1-w04"
+      ],
+      "answer": "gz-5a-u1-w08",
+      "explain": "bedroom：卧室。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w08-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "bedroom",
+      "options": [
+        "A room in a home where you sleep.",
+        "To feel nervous or afraid that something bad may happen.",
+        "A group of words that tells a complete idea.",
+        "Any thing at all; we often use it in questions and negative sentences."
+      ],
+      "answer": "A room in a home where you sleep.",
+      "explain": "bedroom：卧室。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w09-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To feel nervous or afraid that something bad may happen.",
+      "options": [
+        "gz-5a-u1-w02",
+        "gz-5a-u1-w04",
+        "gz-5a-u1-w09",
+        "gz-5a-u1-w10"
+      ],
+      "answer": "gz-5a-u1-w09",
+      "explain": "worry：担心。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w09-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "worry",
+      "options": [
+        "To feel nervous or afraid that something bad may happen.",
+        "Making a lot of sound; not quiet.",
+        "Any thing at all; we often use it in questions and negative sentences.",
+        "A small number of people or things."
+      ],
+      "answer": "To feel nervous or afraid that something bad may happen.",
+      "explain": "worry：担心。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w10-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A small number of people or things.",
+      "options": [
+        "gz-5a-u1-w11",
+        "gz-5a-u1-w10",
+        "gz-5a-u1-w05",
+        "gz-5a-u1-w04"
+      ],
+      "answer": "gz-5a-u1-w10",
+      "explain": "few：有些；很少。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w10-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "few",
+      "options": [
+        "To get back something you lost, or to see something for the first time.",
+        "To drop down from a higher place to a lower place.",
+        "A small number of people or things.",
+        "Any thing at all; we often use it in questions and negative sentences."
+      ],
+      "answer": "A small number of people or things.",
+      "explain": "few：有些；很少。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w11-a",
+      "unitId": "gz-5a-u1",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To get back something you lost, or to see something for the first time.",
+      "options": [
+        "gz-5a-u1-w11",
+        "gz-5a-u1-w06",
+        "gz-5a-u1-w10",
+        "gz-5a-u1-w04"
+      ],
+      "answer": "gz-5a-u1-w11",
+      "explain": "find：找到；发现。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u1-w11-b",
+      "unitId": "gz-5a-u1",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "find",
+      "options": [
+        "To get back something you lost, or to see something for the first time.",
+        "Any thing at all; we often use it in questions and negative sentences.",
+        "A thing that we do not name exactly or do not know exactly.",
+        "A small number of people or things."
+      ],
+      "answer": "To get back something you lost, or to see something for the first time.",
+      "explain": "find：找到；发现。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w01-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "The study of the world and how things work, like plants, stars and machines.",
+      "options": [
+        "gz-5a-u2-w13",
+        "gz-5a-u2-w01",
+        "gz-5a-u2-w07",
+        "gz-5a-u2-w04"
+      ],
+      "answer": "gz-5a-u2-w01",
+      "explain": "science：科学。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w01-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "science",
+      "options": [
+        "The part of something that faces forward, not the back.",
+        "A time when you get to do something you want to do.",
+        "The part of you that thinks, learns and remembers.",
+        "The study of the world and how things work, like plants, stars and machines."
+      ],
+      "answer": "The study of the world and how things work, like plants, stars and machines.",
+      "explain": "science：科学。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w02-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A fun event where people show things, play games or learn about something.",
+      "options": [
+        "gz-5a-u2-w03",
+        "gz-5a-u2-w01",
+        "gz-5a-u2-w02",
+        "gz-5a-u2-w04"
+      ],
+      "answer": "gz-5a-u2-w02",
+      "explain": "fair：（活动）集市；公平的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w02-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "fair",
+      "options": [
+        "The study of the world and how things work, like plants, stars and machines.",
+        "A time when you get to do something you want to do.",
+        "Something you can do well because you learned and practised it.",
+        "A fun event where people show things, play games or learn about something."
+      ],
+      "answer": "A fun event where people show things, play games or learn about something.",
+      "explain": "fair：（活动）集市；公平的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w03-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Something you can do well because you learned and practised it.",
+      "options": [
+        "gz-5a-u2-w03",
+        "gz-5a-u2-w06",
+        "gz-5a-u2-w10",
+        "gz-5a-u2-w09"
+      ],
+      "answer": "gz-5a-u2-w03",
+      "explain": "skill：技能。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w03-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "skill",
+      "options": [
+        "A word that means 'also' or 'in addition to'.",
+        "A machine that can move and do jobs like a person.",
+        "Ideas you give someone to help them do something well.",
+        "Something you can do well because you learned and practised it."
+      ],
+      "answer": "Something you can do well because you learned and practised it.",
+      "explain": "skill：技能。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w04-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A time when you get to do something you want to do.",
+      "options": [
+        "gz-5a-u2-w14",
+        "gz-5a-u2-w07",
+        "gz-5a-u2-w03",
+        "gz-5a-u2-w04"
+      ],
+      "answer": "gz-5a-u2-w04",
+      "explain": "chance：机会。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w04-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "chance",
+      "options": [
+        "Something you can do well because you learned and practised it.",
+        "A time when you get to do something you want to do.",
+        "The part of you that thinks, learns and remembers.",
+        "To be the best in a game or race; to not lose."
+      ],
+      "answer": "A time when you get to do something you want to do.",
+      "explain": "chance：机会。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w05-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To start to be something new or different.",
+      "options": [
+        "gz-5a-u2-w05",
+        "gz-5a-u2-w01",
+        "gz-5a-u2-w03",
+        "gz-5a-u2-w02"
+      ],
+      "answer": "gz-5a-u2-w05",
+      "explain": "become：成为；变得。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w05-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "become",
+      "options": [
+        "A fun event where people show things, play games or learn about something.",
+        "Something you can do well because you learned and practised it.",
+        "The study of the world and how things work, like plants, stars and machines.",
+        "To start to be something new or different."
+      ],
+      "answer": "To start to be something new or different.",
+      "explain": "become：成为；变得。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w06-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A machine that can move and do jobs like a person.",
+      "options": [
+        "gz-5a-u2-w06",
+        "gz-5a-u2-w10",
+        "gz-5a-u2-w13",
+        "gz-5a-u2-w14"
+      ],
+      "answer": "gz-5a-u2-w06",
+      "explain": "robot：机器人。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w06-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "robot",
+      "options": [
+        "The part of something that faces forward, not the back.",
+        "A machine that can move and do jobs like a person.",
+        "To be the best in a game or race; to not lose.",
+        "A word that means 'also' or 'in addition to'."
+      ],
+      "answer": "A machine that can move and do jobs like a person.",
+      "explain": "robot：机器人。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w07-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "The part of you that thinks, learns and remembers.",
+      "options": [
+        "gz-5a-u2-w09",
+        "gz-5a-u2-w11",
+        "gz-5a-u2-w06",
+        "gz-5a-u2-w07"
+      ],
+      "answer": "gz-5a-u2-w07",
+      "explain": "mind：头脑。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w07-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "mind",
+      "options": [
+        "Making you want to know or learn more about something.",
+        "Ideas you give someone to help them do something well.",
+        "A machine that can move and do jobs like a person.",
+        "The part of you that thinks, learns and remembers."
+      ],
+      "answer": "The part of you that thinks, learns and remembers.",
+      "explain": "mind：头脑。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w08-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To have clothes or shoes on your body.",
+      "options": [
+        "gz-5a-u2-w08",
+        "gz-5a-u2-w09",
+        "gz-5a-u2-w12",
+        "gz-5a-u2-w05"
+      ],
+      "answer": "gz-5a-u2-w08",
+      "explain": "wear：穿。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w08-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "wear",
+      "options": [
+        "To have clothes or shoes on your body.",
+        "To look or feel like something is true.",
+        "Ideas you give someone to help them do something well.",
+        "To start to be something new or different."
+      ],
+      "answer": "To have clothes or shoes on your body.",
+      "explain": "wear：穿。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w09-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Ideas you give someone to help them do something well.",
+      "options": [
+        "gz-5a-u2-w08",
+        "gz-5a-u2-w14",
+        "gz-5a-u2-w07",
+        "gz-5a-u2-w09"
+      ],
+      "answer": "gz-5a-u2-w09",
+      "explain": "advice：建议。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w09-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "advice",
+      "options": [
+        "To be the best in a game or race; to not lose.",
+        "Ideas you give someone to help them do something well.",
+        "The part of you that thinks, learns and remembers.",
+        "To have clothes or shoes on your body."
+      ],
+      "answer": "Ideas you give someone to help them do something well.",
+      "explain": "advice：建议。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w10-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 3,
+      "prompt": "A word that means 'also' or 'in addition to'.",
+      "options": [
+        "gz-5a-u2-w06",
+        "gz-5a-u2-w14",
+        "gz-5a-u2-w10",
+        "gz-5a-u2-w12"
+      ],
+      "answer": "gz-5a-u2-w10",
+      "explain": "besides：此外。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w10-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 3,
+      "prompt": "besides",
+      "options": [
+        "A word that means 'also' or 'in addition to'.",
+        "A machine that can move and do jobs like a person.",
+        "To be the best in a game or race; to not lose.",
+        "To look or feel like something is true."
+      ],
+      "answer": "A word that means 'also' or 'in addition to'.",
+      "explain": "besides：此外。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w11-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Making you want to know or learn more about something.",
+      "options": [
+        "gz-5a-u2-w11",
+        "gz-5a-u2-w10",
+        "gz-5a-u2-w02",
+        "gz-5a-u2-w09"
+      ],
+      "answer": "gz-5a-u2-w11",
+      "explain": "interesting：有趣的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w11-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "interesting",
+      "options": [
+        "Making you want to know or learn more about something.",
+        "A word that means 'also' or 'in addition to'.",
+        "A fun event where people show things, play games or learn about something.",
+        "Ideas you give someone to help them do something well."
+      ],
+      "answer": "Making you want to know or learn more about something.",
+      "explain": "interesting：有趣的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w12-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To look or feel like something is true.",
+      "options": [
+        "gz-5a-u2-w10",
+        "gz-5a-u2-w11",
+        "gz-5a-u2-w01",
+        "gz-5a-u2-w12"
+      ],
+      "answer": "gz-5a-u2-w12",
+      "explain": "seem：似乎，好像。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w12-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "seem",
+      "options": [
+        "The study of the world and how things work, like plants, stars and machines.",
+        "Making you want to know or learn more about something.",
+        "A word that means 'also' or 'in addition to'.",
+        "To look or feel like something is true."
+      ],
+      "answer": "To look or feel like something is true.",
+      "explain": "seem：似乎，好像。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w13-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "The part of something that faces forward, not the back.",
+      "options": [
+        "gz-5a-u2-w12",
+        "gz-5a-u2-w02",
+        "gz-5a-u2-w13",
+        "gz-5a-u2-w04"
+      ],
+      "answer": "gz-5a-u2-w13",
+      "explain": "front：前面；正面。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w13-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "front",
+      "options": [
+        "To look or feel like something is true.",
+        "The part of something that faces forward, not the back.",
+        "A time when you get to do something you want to do.",
+        "A fun event where people show things, play games or learn about something."
+      ],
+      "answer": "The part of something that faces forward, not the back.",
+      "explain": "front：前面；正面。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w14-a",
+      "unitId": "gz-5a-u2",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To be the best in a game or race; to not lose.",
+      "options": [
+        "gz-5a-u2-w11",
+        "gz-5a-u2-w14",
+        "gz-5a-u2-w06",
+        "gz-5a-u2-w02"
+      ],
+      "answer": "gz-5a-u2-w14",
+      "explain": "win：赢得；获胜。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u2-w14-b",
+      "unitId": "gz-5a-u2",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "win",
+      "options": [
+        "A fun event where people show things, play games or learn about something.",
+        "To be the best in a game or race; to not lose.",
+        "A machine that can move and do jobs like a person.",
+        "Making you want to know or learn more about something."
+      ],
+      "answer": "To be the best in a game or race; to not lose.",
+      "explain": "win：赢得；获胜。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w01-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Not well; sick, so you may need to stay in bed.",
+      "options": [
+        "gz-5a-u3-w14",
+        "gz-5a-u3-w09",
+        "gz-5a-u3-w04",
+        "gz-5a-u3-w01"
+      ],
+      "answer": "gz-5a-u3-w01",
+      "explain": "ill：生病的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w01-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "ill",
+      "options": [
+        "To think that something is true or that someone is right.",
+        "Not correct; not right.",
+        "The empty area around or between things; also the place far above Earth where stars are.",
+        "Not well; sick, so you may need to stay in bed."
+      ],
+      "answer": "Not well; sick, so you may need to stay in bed.",
+      "explain": "ill：生病的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w02-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Not good; making you feel unhappy.",
+      "options": [
+        "gz-5a-u3-w04",
+        "gz-5a-u3-w02",
+        "gz-5a-u3-w13",
+        "gz-5a-u3-w09"
+      ],
+      "answer": "gz-5a-u3-w02",
+      "explain": "bad：糟糕的；坏的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w02-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "bad",
+      "options": [
+        "Not good; making you feel unhappy.",
+        "To think that something is true or that someone is right.",
+        "Not correct; not right.",
+        "Knowing what something means or how something works."
+      ],
+      "answer": "Not good; making you feel unhappy.",
+      "explain": "bad：糟糕的；坏的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w03-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "An animal that lives with you at home, like a cat or a dog.",
+      "options": [
+        "gz-5a-u3-w15",
+        "gz-5a-u3-w03",
+        "gz-5a-u3-w09",
+        "gz-5a-u3-w07"
+      ],
+      "answer": "gz-5a-u3-w03",
+      "explain": "pet：宠物。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w03-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "pet",
+      "options": [
+        "Feeling unhappy, like when you want to cry.",
+        "An animal that lives with you at home, like a cat or a dog.",
+        "To cause pain to someone, or to feel pain in your body.",
+        "To think that something is true or that someone is right."
+      ],
+      "answer": "An animal that lives with you at home, like a cat or a dog.",
+      "explain": "pet：宠物。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w04-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Not correct; not right.",
+      "options": [
+        "gz-5a-u3-w11",
+        "gz-5a-u3-w14",
+        "gz-5a-u3-w02",
+        "gz-5a-u3-w04"
+      ],
+      "answer": "gz-5a-u3-w04",
+      "explain": "wrong：错误的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w04-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "wrong",
+      "options": [
+        "Not good; making you feel unhappy.",
+        "The empty area around or between things; also the place far above Earth where stars are.",
+        "Not easy to do or to understand.",
+        "Not correct; not right."
+      ],
+      "answer": "Not correct; not right.",
+      "explain": "wrong：错误的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w05-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To feel sad because someone you love is far away.",
+      "options": [
+        "gz-5a-u3-w11",
+        "gz-5a-u3-w03",
+        "gz-5a-u3-w05",
+        "gz-5a-u3-w02"
+      ],
+      "answer": "gz-5a-u3-w05",
+      "explain": "miss：想念；错过。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w05-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "miss",
+      "options": [
+        "To feel sad because someone you love is far away.",
+        "An animal that lives with you at home, like a cat or a dog.",
+        "Not good; making you feel unhappy.",
+        "Not easy to do or to understand."
+      ],
+      "answer": "To feel sad because someone you love is far away.",
+      "explain": "miss：想念；错过。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w06-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "The town or city where you were born or grew up.",
+      "options": [
+        "gz-5a-u3-w16",
+        "gz-5a-u3-w14",
+        "gz-5a-u3-w10",
+        "gz-5a-u3-w06"
+      ],
+      "answer": "gz-5a-u3-w06",
+      "explain": "hometown：家乡。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w06-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "hometown",
+      "options": [
+        "A score for your school work; also your year at school.",
+        "The empty area around or between things; also the place far above Earth where stars are.",
+        "The town or city where you were born or grew up.",
+        "A word that makes another word stronger, like 'very good'."
+      ],
+      "answer": "The town or city where you were born or grew up.",
+      "explain": "hometown：家乡。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w07-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Feeling unhappy, like when you want to cry.",
+      "options": [
+        "gz-5a-u3-w07",
+        "gz-5a-u3-w06",
+        "gz-5a-u3-w11",
+        "gz-5a-u3-w08"
+      ],
+      "answer": "gz-5a-u3-w07",
+      "explain": "sad：悲伤的；难过的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w07-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "sad",
+      "options": [
+        "Not easy to do or to understand.",
+        "Feeling unhappy, like when you want to cry.",
+        "To not win a game, or to not be able to find something.",
+        "The town or city where you were born or grew up."
+      ],
+      "answer": "Feeling unhappy, like when you want to cry.",
+      "explain": "sad：悲伤的；难过的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w08-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To not win a game, or to not be able to find something.",
+      "options": [
+        "gz-5a-u3-w06",
+        "gz-5a-u3-w08",
+        "gz-5a-u3-w12",
+        "gz-5a-u3-w05"
+      ],
+      "answer": "gz-5a-u3-w08",
+      "explain": "lose：输掉。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w08-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "lose",
+      "options": [
+        "The town or city where you were born or grew up.",
+        "To spend time learning about something.",
+        "To feel sad because someone you love is far away.",
+        "To not win a game, or to not be able to find something."
+      ],
+      "answer": "To not win a game, or to not be able to find something.",
+      "explain": "lose：输掉。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w09-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To think that something is true or that someone is right.",
+      "options": [
+        "gz-5a-u3-w04",
+        "gz-5a-u3-w03",
+        "gz-5a-u3-w01",
+        "gz-5a-u3-w09"
+      ],
+      "answer": "gz-5a-u3-w09",
+      "explain": "believe：相信；认为。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w09-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "believe",
+      "options": [
+        "To think that something is true or that someone is right.",
+        "An animal that lives with you at home, like a cat or a dog.",
+        "Not correct; not right.",
+        "Not well; sick, so you may need to stay in bed."
+      ],
+      "answer": "To think that something is true or that someone is right.",
+      "explain": "believe：相信；认为。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w10-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A score for your school work; also your year at school.",
+      "options": [
+        "gz-5a-u3-w07",
+        "gz-5a-u3-w09",
+        "gz-5a-u3-w14",
+        "gz-5a-u3-w10"
+      ],
+      "answer": "gz-5a-u3-w10",
+      "explain": "grade：成绩；年级。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w10-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "grade",
+      "options": [
+        "To think that something is true or that someone is right.",
+        "Feeling unhappy, like when you want to cry.",
+        "A score for your school work; also your year at school.",
+        "The empty area around or between things; also the place far above Earth where stars are."
+      ],
+      "answer": "A score for your school work; also your year at school.",
+      "explain": "grade：成绩；年级。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w11-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Not easy to do or to understand.",
+      "options": [
+        "gz-5a-u3-w11",
+        "gz-5a-u3-w13",
+        "gz-5a-u3-w06",
+        "gz-5a-u3-w02"
+      ],
+      "answer": "gz-5a-u3-w11",
+      "explain": "difficult：困难的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w11-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "difficult",
+      "options": [
+        "Not good; making you feel unhappy.",
+        "Knowing what something means or how something works.",
+        "Not easy to do or to understand.",
+        "The town or city where you were born or grew up."
+      ],
+      "answer": "Not easy to do or to understand.",
+      "explain": "difficult：困难的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w12-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To spend time learning about something.",
+      "options": [
+        "gz-5a-u3-w13",
+        "gz-5a-u3-w09",
+        "gz-5a-u3-w11",
+        "gz-5a-u3-w12"
+      ],
+      "answer": "gz-5a-u3-w12",
+      "explain": "study：学习。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w12-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "study",
+      "options": [
+        "Knowing what something means or how something works.",
+        "To think that something is true or that someone is right.",
+        "To spend time learning about something.",
+        "Not easy to do or to understand."
+      ],
+      "answer": "To spend time learning about something.",
+      "explain": "study：学习。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w13-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 3,
+      "prompt": "Knowing what something means or how something works.",
+      "options": [
+        "gz-5a-u3-w13",
+        "gz-5a-u3-w15",
+        "gz-5a-u3-w06",
+        "gz-5a-u3-w16"
+      ],
+      "answer": "gz-5a-u3-w13",
+      "explain": "understanding：理解。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w13-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 3,
+      "prompt": "understanding",
+      "options": [
+        "The town or city where you were born or grew up.",
+        "To cause pain to someone, or to feel pain in your body.",
+        "Knowing what something means or how something works.",
+        "A word that makes another word stronger, like 'very good'."
+      ],
+      "answer": "Knowing what something means or how something works.",
+      "explain": "understanding：理解。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w14-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "The empty area around or between things; also the place far above Earth where stars are.",
+      "options": [
+        "gz-5a-u3-w06",
+        "gz-5a-u3-w14",
+        "gz-5a-u3-w11",
+        "gz-5a-u3-w13"
+      ],
+      "answer": "gz-5a-u3-w14",
+      "explain": "space：空间；太空。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w14-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "space",
+      "options": [
+        "The town or city where you were born or grew up.",
+        "Knowing what something means or how something works.",
+        "Not easy to do or to understand.",
+        "The empty area around or between things; also the place far above Earth where stars are."
+      ],
+      "answer": "The empty area around or between things; also the place far above Earth where stars are.",
+      "explain": "space：空间；太空。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w15-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To cause pain to someone, or to feel pain in your body.",
+      "options": [
+        "gz-5a-u3-w04",
+        "gz-5a-u3-w15",
+        "gz-5a-u3-w01",
+        "gz-5a-u3-w03"
+      ],
+      "answer": "gz-5a-u3-w15",
+      "explain": "hurt：伤害；受伤。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w15-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "hurt",
+      "options": [
+        "Not correct; not right.",
+        "Not well; sick, so you may need to stay in bed.",
+        "An animal that lives with you at home, like a cat or a dog.",
+        "To cause pain to someone, or to feel pain in your body."
+      ],
+      "answer": "To cause pain to someone, or to feel pain in your body.",
+      "explain": "hurt：伤害；受伤。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w16-a",
+      "unitId": "gz-5a-u3",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A word that makes another word stronger, like 'very good'.",
+      "options": [
+        "gz-5a-u3-w16",
+        "gz-5a-u3-w04",
+        "gz-5a-u3-w01",
+        "gz-5a-u3-w14"
+      ],
+      "answer": "gz-5a-u3-w16",
+      "explain": "very：非常。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u3-w16-b",
+      "unitId": "gz-5a-u3",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "very",
+      "options": [
+        "A word that makes another word stronger, like 'very good'.",
+        "Not correct; not right.",
+        "The empty area around or between things; also the place far above Earth where stars are.",
+        "Not well; sick, so you may need to stay in bed."
+      ],
+      "answer": "A word that makes another word stronger, like 'very good'.",
+      "explain": "very：非常。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w01-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Weighing a lot and hard to lift; also very strong, like heavy rain.",
+      "options": [
+        "gz-5a-u4-w09",
+        "gz-5a-u4-w02",
+        "gz-5a-u4-w03",
+        "gz-5a-u4-w01"
+      ],
+      "answer": "gz-5a-u4-w01",
+      "explain": "heavy：严重的；沉的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w01-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "heavy",
+      "options": [
+        "In something, not out of it; in a room or building.",
+        "To take something with you when you come to a place.",
+        "Most of the time; normally.",
+        "Weighing a lot and hard to lift; also very strong, like heavy rain."
+      ],
+      "answer": "Weighing a lot and hard to lift; also very strong, like heavy rain.",
+      "explain": "heavy：严重的；沉的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w02-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To take something with you when you come to a place.",
+      "options": [
+        "gz-5a-u4-w05",
+        "gz-5a-u4-w09",
+        "gz-5a-u4-w03",
+        "gz-5a-u4-w02"
+      ],
+      "answer": "gz-5a-u4-w02",
+      "explain": "bring：带来。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w02-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "bring",
+      "options": [
+        "In something, not out of it; in a room or building.",
+        "To go after someone, or to do what a rule says.",
+        "To take something with you when you come to a place.",
+        "Most of the time; normally."
+      ],
+      "answer": "To take something with you when you come to a place.",
+      "explain": "bring：带来。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w03-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "In something, not out of it; in a room or building.",
+      "options": [
+        "gz-5a-u4-w03",
+        "gz-5a-u4-w07",
+        "gz-5a-u4-w08",
+        "gz-5a-u4-w04"
+      ],
+      "answer": "gz-5a-u4-w03",
+      "explain": "inside：在里面。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w03-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "inside",
+      "options": [
+        "In something, not out of it; in a room or building.",
+        "A piece of news or writing that tells people what happened.",
+        "Not inside; out in the open air.",
+        "Not in danger; not likely to be hurt."
+      ],
+      "answer": "In something, not out of it; in a room or building.",
+      "explain": "inside：在里面。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w04-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A piece of news or writing that tells people what happened.",
+      "options": [
+        "gz-5a-u4-w07",
+        "gz-5a-u4-w08",
+        "gz-5a-u4-w04",
+        "gz-5a-u4-w03"
+      ],
+      "answer": "gz-5a-u4-w04",
+      "explain": "report：报道。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w04-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "report",
+      "options": [
+        "Not inside; out in the open air.",
+        "In something, not out of it; in a room or building.",
+        "A piece of news or writing that tells people what happened.",
+        "Not in danger; not likely to be hurt."
+      ],
+      "answer": "A piece of news or writing that tells people what happened.",
+      "explain": "report：报道。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w05-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To go after someone, or to do what a rule says.",
+      "options": [
+        "gz-5a-u4-w08",
+        "gz-5a-u4-w05",
+        "gz-5a-u4-w01",
+        "gz-5a-u4-w09"
+      ],
+      "answer": "gz-5a-u4-w05",
+      "explain": "follow：遵循；跟随。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w05-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "follow",
+      "options": [
+        "Weighing a lot and hard to lift; also very strong, like heavy rain.",
+        "To go after someone, or to do what a rule says.",
+        "Most of the time; normally.",
+        "Not in danger; not likely to be hurt."
+      ],
+      "answer": "To go after someone, or to do what a rule says.",
+      "explain": "follow：遵循；跟随。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w06-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To take place; to become real, often by chance.",
+      "options": [
+        "gz-5a-u4-w03",
+        "gz-5a-u4-w06",
+        "gz-5a-u4-w08",
+        "gz-5a-u4-w04"
+      ],
+      "answer": "gz-5a-u4-w06",
+      "explain": "happen：碰巧；发生。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w06-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "happen",
+      "options": [
+        "In something, not out of it; in a room or building.",
+        "To take place; to become real, often by chance.",
+        "A piece of news or writing that tells people what happened.",
+        "Not in danger; not likely to be hurt."
+      ],
+      "answer": "To take place; to become real, often by chance.",
+      "explain": "happen：碰巧；发生。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w07-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Not inside; out in the open air.",
+      "options": [
+        "gz-5a-u4-w02",
+        "gz-5a-u4-w05",
+        "gz-5a-u4-w04",
+        "gz-5a-u4-w07"
+      ],
+      "answer": "gz-5a-u4-w07",
+      "explain": "outside：在外面。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w07-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "outside",
+      "options": [
+        "To go after someone, or to do what a rule says.",
+        "To take something with you when you come to a place.",
+        "Not inside; out in the open air.",
+        "A piece of news or writing that tells people what happened."
+      ],
+      "answer": "Not inside; out in the open air.",
+      "explain": "outside：在外面。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w08-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Not in danger; not likely to be hurt.",
+      "options": [
+        "gz-5a-u4-w06",
+        "gz-5a-u4-w08",
+        "gz-5a-u4-w03",
+        "gz-5a-u4-w04"
+      ],
+      "answer": "gz-5a-u4-w08",
+      "explain": "safe：安全的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w08-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "safe",
+      "options": [
+        "A piece of news or writing that tells people what happened.",
+        "In something, not out of it; in a room or building.",
+        "To take place; to become real, often by chance.",
+        "Not in danger; not likely to be hurt."
+      ],
+      "answer": "Not in danger; not likely to be hurt.",
+      "explain": "safe：安全的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w09-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Most of the time; normally.",
+      "options": [
+        "gz-5a-u4-w01",
+        "gz-5a-u4-w02",
+        "gz-5a-u4-w09",
+        "gz-5a-u4-w04"
+      ],
+      "answer": "gz-5a-u4-w09",
+      "explain": "usually：通常。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w09-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "usually",
+      "options": [
+        "Weighing a lot and hard to lift; also very strong, like heavy rain.",
+        "A piece of news or writing that tells people what happened.",
+        "To take something with you when you come to a place.",
+        "Most of the time; normally."
+      ],
+      "answer": "Most of the time; normally.",
+      "explain": "usually：通常。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w10-a",
+      "unitId": "gz-5a-u4",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "To come down to the ground, like a plane or a bird.",
+      "options": [
+        "gz-5a-u4-w04",
+        "gz-5a-u4-w10",
+        "gz-5a-u4-w07",
+        "gz-5a-u4-w09"
+      ],
+      "answer": "gz-5a-u4-w10",
+      "explain": "land：登陆；土地。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u4-w10-b",
+      "unitId": "gz-5a-u4",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "land",
+      "options": [
+        "To come down to the ground, like a plane or a bird.",
+        "Most of the time; normally.",
+        "A piece of news or writing that tells people what happened.",
+        "Not inside; out in the open air."
+      ],
+      "answer": "To come down to the ground, like a plane or a bird.",
+      "explain": "land：登陆；土地。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w01-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Not high; near the ground or at a small number.",
+      "options": [
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w01",
+        "gz-5a-u5-w04",
+        "gz-5a-u5-w05"
+      ],
+      "answer": "gz-5a-u5-w01",
+      "explain": "low：低的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w01-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "low",
+      "options": [
+        "A soft hat with a hard front part, often worn in sports.",
+        "Something you wear on your head to keep warm or keep off the sun.",
+        "Not high; near the ground or at a small number.",
+        "Under something, or lower than a number."
+      ],
+      "answer": "Not high; near the ground or at a small number.",
+      "explain": "low：低的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w02-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Far above the ground or at a big number.",
+      "options": [
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w06",
+        "gz-5a-u5-w02",
+        "gz-5a-u5-w08"
+      ],
+      "answer": "gz-5a-u5-w02",
+      "explain": "high：高的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w02-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "high",
+      "options": [
+        "A piece of clothing for girls that hangs down from the waist.",
+        "Short trousers that end above the knees.",
+        "Something you wear on your head to keep warm or keep off the sun.",
+        "Far above the ground or at a big number."
+      ],
+      "answer": "Far above the ground or at a big number.",
+      "explain": "high：高的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w03-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A unit we use to measure how hot or cold something is.",
+      "options": [
+        "gz-5a-u5-w03",
+        "gz-5a-u5-w10",
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w06"
+      ],
+      "answer": "gz-5a-u5-w03",
+      "explain": "degree：度数。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w03-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "degree",
+      "options": [
+        "How hot or cold something is, measured in degrees.",
+        "Something you wear on your head to keep warm or keep off the sun.",
+        "A unit we use to measure how hot or cold something is.",
+        "A piece of clothing for girls that hangs down from the waist."
+      ],
+      "answer": "A unit we use to measure how hot or cold something is.",
+      "explain": "degree：度数。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w04-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Under something, or lower than a number.",
+      "options": [
+        "gz-5a-u5-w13",
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w04",
+        "gz-5a-u5-w14"
+      ],
+      "answer": "gz-5a-u5-w04",
+      "explain": "below：低于；在……下面。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w04-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "below",
+      "options": [
+        "Under something, or lower than a number.",
+        "A word we use to say something is possible, like 'It may rain'.",
+        "With lots of sunshine and few clouds.",
+        "Something you wear on your head to keep warm or keep off the sun."
+      ],
+      "answer": "Under something, or lower than a number.",
+      "explain": "below：低于；在……下面。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w05-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A soft hat with a hard front part, often worn in sports.",
+      "options": [
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w03",
+        "gz-5a-u5-w13",
+        "gz-5a-u5-w05"
+      ],
+      "answer": "gz-5a-u5-w05",
+      "explain": "cap：帽子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w05-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "cap",
+      "options": [
+        "A unit we use to measure how hot or cold something is.",
+        "With lots of sunshine and few clouds.",
+        "A soft hat with a hard front part, often worn in sports.",
+        "Something you wear on your head to keep warm or keep off the sun."
+      ],
+      "answer": "A soft hat with a hard front part, often worn in sports.",
+      "explain": "cap：帽子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w06-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A piece of clothing for girls that hangs down from the waist.",
+      "options": [
+        "gz-5a-u5-w06",
+        "gz-5a-u5-w12",
+        "gz-5a-u5-w01",
+        "gz-5a-u5-w09"
+      ],
+      "answer": "gz-5a-u5-w06",
+      "explain": "skirt：裙子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w06-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "skirt",
+      "options": [
+        "A piece of clothing for girls that hangs down from the waist.",
+        "A long piece of cloth you wear around your neck to keep warm.",
+        "With many clouds in the sky, not sunny.",
+        "Not high; near the ground or at a small number."
+      ],
+      "answer": "A piece of clothing for girls that hangs down from the waist.",
+      "explain": "skirt：裙子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w07-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Two things that are the same and used together, like shoes or socks.",
+      "options": [
+        "gz-5a-u5-w04",
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w13",
+        "gz-5a-u5-w07"
+      ],
+      "answer": "gz-5a-u5-w07",
+      "explain": "pair：条；双。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w07-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "pair",
+      "options": [
+        "Two things that are the same and used together, like shoes or socks.",
+        "Something you wear on your head to keep warm or keep off the sun.",
+        "With lots of sunshine and few clouds.",
+        "Under something, or lower than a number."
+      ],
+      "answer": "Two things that are the same and used together, like shoes or socks.",
+      "explain": "pair：条；双。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w08-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Short trousers that end above the knees.",
+      "options": [
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w12",
+        "gz-5a-u5-w08",
+        "gz-5a-u5-w10"
+      ],
+      "answer": "gz-5a-u5-w08",
+      "explain": "shorts：短裤。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w08-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "shorts",
+      "options": [
+        "Short trousers that end above the knees.",
+        "A long piece of cloth you wear around your neck to keep warm.",
+        "Something you wear on your head to keep warm or keep off the sun.",
+        "How hot or cold something is, measured in degrees."
+      ],
+      "answer": "Short trousers that end above the knees.",
+      "explain": "shorts：短裤。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w09-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "With many clouds in the sky, not sunny.",
+      "options": [
+        "gz-5a-u5-w10",
+        "gz-5a-u5-w04",
+        "gz-5a-u5-w09",
+        "gz-5a-u5-w02"
+      ],
+      "answer": "gz-5a-u5-w09",
+      "explain": "cloudy：多云的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w09-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "cloudy",
+      "options": [
+        "How hot or cold something is, measured in degrees.",
+        "With many clouds in the sky, not sunny.",
+        "Under something, or lower than a number.",
+        "Far above the ground or at a big number."
+      ],
+      "answer": "With many clouds in the sky, not sunny.",
+      "explain": "cloudy：多云的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w10-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "How hot or cold something is, measured in degrees.",
+      "options": [
+        "gz-5a-u5-w10",
+        "gz-5a-u5-w04",
+        "gz-5a-u5-w12",
+        "gz-5a-u5-w11"
+      ],
+      "answer": "gz-5a-u5-w10",
+      "explain": "temperature：温度。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w10-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "temperature",
+      "options": [
+        "Under something, or lower than a number.",
+        "How hot or cold something is, measured in degrees.",
+        "A long piece of cloth you wear around your neck to keep warm.",
+        "Something you wear on your head to keep warm or keep off the sun."
+      ],
+      "answer": "How hot or cold something is, measured in degrees.",
+      "explain": "temperature：温度。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w11-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Something you wear on your head to keep warm or keep off the sun.",
+      "options": [
+        "gz-5a-u5-w08",
+        "gz-5a-u5-w05",
+        "gz-5a-u5-w06",
+        "gz-5a-u5-w11"
+      ],
+      "answer": "gz-5a-u5-w11",
+      "explain": "hat：帽子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w11-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "hat",
+      "options": [
+        "A piece of clothing for girls that hangs down from the waist.",
+        "A soft hat with a hard front part, often worn in sports.",
+        "Something you wear on your head to keep warm or keep off the sun.",
+        "Short trousers that end above the knees."
+      ],
+      "answer": "Something you wear on your head to keep warm or keep off the sun.",
+      "explain": "hat：帽子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w12-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A long piece of cloth you wear around your neck to keep warm.",
+      "options": [
+        "gz-5a-u5-w02",
+        "gz-5a-u5-w12",
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w14"
+      ],
+      "answer": "gz-5a-u5-w12",
+      "explain": "scarf：围巾。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w12-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "scarf",
+      "options": [
+        "A long piece of cloth you wear around your neck to keep warm.",
+        "A word we use to say something is possible, like 'It may rain'.",
+        "Something you wear on your head to keep warm or keep off the sun.",
+        "Far above the ground or at a big number."
+      ],
+      "answer": "A long piece of cloth you wear around your neck to keep warm.",
+      "explain": "scarf：围巾。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w13-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "With lots of sunshine and few clouds.",
+      "options": [
+        "gz-5a-u5-w14",
+        "gz-5a-u5-w12",
+        "gz-5a-u5-w01",
+        "gz-5a-u5-w13"
+      ],
+      "answer": "gz-5a-u5-w13",
+      "explain": "sunny：晴朗的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w13-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "sunny",
+      "options": [
+        "A word we use to say something is possible, like 'It may rain'.",
+        "A long piece of cloth you wear around your neck to keep warm.",
+        "With lots of sunshine and few clouds.",
+        "Not high; near the ground or at a small number."
+      ],
+      "answer": "With lots of sunshine and few clouds.",
+      "explain": "sunny：晴朗的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w14-a",
+      "unitId": "gz-5a-u5",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A word we use to say something is possible, like 'It may rain'.",
+      "options": [
+        "gz-5a-u5-w10",
+        "gz-5a-u5-w12",
+        "gz-5a-u5-w11",
+        "gz-5a-u5-w14"
+      ],
+      "answer": "gz-5a-u5-w14",
+      "explain": "may：可以；可能。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u5-w14-b",
+      "unitId": "gz-5a-u5",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "may",
+      "options": [
+        "A long piece of cloth you wear around your neck to keep warm.",
+        "How hot or cold something is, measured in degrees.",
+        "Something you wear on your head to keep warm or keep off the sun.",
+        "A word we use to say something is possible, like 'It may rain'."
+      ],
+      "answer": "A word we use to say something is possible, like 'It may rain'.",
+      "explain": "may：可以；可能。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w01-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A person who travels and works in space.",
+      "options": [
+        "gz-5a-u6-w11",
+        "gz-5a-u6-w04",
+        "gz-5a-u6-w01",
+        "gz-5a-u6-w06"
+      ],
+      "answer": "gz-5a-u6-w01",
+      "explain": "astronaut：航天员。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w01-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "astronaut",
+      "options": [
+        "Something you use to carry your books or other things in.",
+        "A person who travels and works in space.",
+        "A picture made with a camera.",
+        "A land with its own people and government, like China."
+      ],
+      "answer": "A person who travels and works in space.",
+      "explain": "astronaut：航天员。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w02-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A place where people grow food or keep animals.",
+      "options": [
+        "gz-5a-u6-w02",
+        "gz-5a-u6-w04",
+        "gz-5a-u6-w05",
+        "gz-5a-u6-w03"
+      ],
+      "answer": "gz-5a-u6-w02",
+      "explain": "farm：农场。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w02-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "farm",
+      "options": [
+        "A place where people grow food or keep animals.",
+        "A land with its own people and government, like China.",
+        "To go from one place to another, often far away.",
+        "The time that has not happened yet; tomorrow and after."
+      ],
+      "answer": "A place where people grow food or keep animals.",
+      "explain": "farm：农场。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w03-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To go from one place to another, often far away.",
+      "options": [
+        "gz-5a-u6-w03",
+        "gz-5a-u6-w04",
+        "gz-5a-u6-w11",
+        "gz-5a-u6-w02"
+      ],
+      "answer": "gz-5a-u6-w03",
+      "explain": "travel：旅行。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w03-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "travel",
+      "options": [
+        "A picture made with a camera.",
+        "A land with its own people and government, like China.",
+        "To go from one place to another, often far away.",
+        "A place where people grow food or keep animals."
+      ],
+      "answer": "To go from one place to another, often far away.",
+      "explain": "travel：旅行。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w04-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A land with its own people and government, like China.",
+      "options": [
+        "gz-5a-u6-w02",
+        "gz-5a-u6-w10",
+        "gz-5a-u6-w08",
+        "gz-5a-u6-w04"
+      ],
+      "answer": "gz-5a-u6-w04",
+      "explain": "country：国家。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w04-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "country",
+      "options": [
+        "A land with its own people and government, like China.",
+        "The way a person, animal or plant lives; being alive.",
+        "A place where travellers pay money to sleep for the night.",
+        "A place where people grow food or keep animals."
+      ],
+      "answer": "A land with its own people and government, like China.",
+      "explain": "country：国家。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w05-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "The time that has not happened yet; tomorrow and after.",
+      "options": [
+        "gz-5a-u6-w09",
+        "gz-5a-u6-w02",
+        "gz-5a-u6-w05",
+        "gz-5a-u6-w10"
+      ],
+      "answer": "gz-5a-u6-w05",
+      "explain": "future：将来的；未来。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w05-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "future",
+      "options": [
+        "The planet we live on.",
+        "A place where travellers pay money to sleep for the night.",
+        "A place where people grow food or keep animals.",
+        "The time that has not happened yet; tomorrow and after."
+      ],
+      "answer": "The time that has not happened yet; tomorrow and after.",
+      "explain": "future：将来的；未来。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w06-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Something you use to carry your books or other things in.",
+      "options": [
+        "gz-5a-u6-w11",
+        "gz-5a-u6-w05",
+        "gz-5a-u6-w10",
+        "gz-5a-u6-w06"
+      ],
+      "answer": "gz-5a-u6-w06",
+      "explain": "bag：包；袋。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w06-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "bag",
+      "options": [
+        "The time that has not happened yet; tomorrow and after.",
+        "Something you use to carry your books or other things in.",
+        "A place where travellers pay money to sleep for the night.",
+        "A picture made with a camera."
+      ],
+      "answer": "Something you use to carry your books or other things in.",
+      "explain": "bag：包；袋。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w07-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "The round bright object that moves around Earth in the night sky.",
+      "options": [
+        "gz-5a-u6-w12",
+        "gz-5a-u6-w02",
+        "gz-5a-u6-w07",
+        "gz-5a-u6-w06"
+      ],
+      "answer": "gz-5a-u6-w07",
+      "explain": "moon：月亮；月球。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w07-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "moon",
+      "options": [
+        "To sit on a bike or a horse and make it move; also the trip you take.",
+        "Something you use to carry your books or other things in.",
+        "A place where people grow food or keep animals.",
+        "The round bright object that moves around Earth in the night sky."
+      ],
+      "answer": "The round bright object that moves around Earth in the night sky.",
+      "explain": "moon：月亮；月球。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w08-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "The way a person, animal or plant lives; being alive.",
+      "options": [
+        "gz-5a-u6-w08",
+        "gz-5a-u6-w06",
+        "gz-5a-u6-w01",
+        "gz-5a-u6-w07"
+      ],
+      "answer": "gz-5a-u6-w08",
+      "explain": "life：生活；生命。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w08-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "life",
+      "options": [
+        "A person who travels and works in space.",
+        "Something you use to carry your books or other things in.",
+        "The way a person, animal or plant lives; being alive.",
+        "The round bright object that moves around Earth in the night sky."
+      ],
+      "answer": "The way a person, animal or plant lives; being alive.",
+      "explain": "life：生活；生命。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w09-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "The planet we live on.",
+      "options": [
+        "gz-5a-u6-w08",
+        "gz-5a-u6-w10",
+        "gz-5a-u6-w09",
+        "gz-5a-u6-w04"
+      ],
+      "answer": "gz-5a-u6-w09",
+      "explain": "Earth：地球。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w09-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "Earth",
+      "options": [
+        "The planet we live on.",
+        "A land with its own people and government, like China.",
+        "A place where travellers pay money to sleep for the night.",
+        "The way a person, animal or plant lives; being alive."
+      ],
+      "answer": "The planet we live on.",
+      "explain": "Earth：地球。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w10-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A place where travellers pay money to sleep for the night.",
+      "options": [
+        "gz-5a-u6-w02",
+        "gz-5a-u6-w10",
+        "gz-5a-u6-w07",
+        "gz-5a-u6-w06"
+      ],
+      "answer": "gz-5a-u6-w10",
+      "explain": "hotel：酒店。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w10-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "hotel",
+      "options": [
+        "A place where travellers pay money to sleep for the night.",
+        "Something you use to carry your books or other things in.",
+        "A place where people grow food or keep animals.",
+        "The round bright object that moves around Earth in the night sky."
+      ],
+      "answer": "A place where travellers pay money to sleep for the night.",
+      "explain": "hotel：酒店。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w11-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A picture made with a camera.",
+      "options": [
+        "gz-5a-u6-w12",
+        "gz-5a-u6-w10",
+        "gz-5a-u6-w09",
+        "gz-5a-u6-w11"
+      ],
+      "answer": "gz-5a-u6-w11",
+      "explain": "photo：照片。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w11-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "photo",
+      "options": [
+        "A picture made with a camera.",
+        "To sit on a bike or a horse and make it move; also the trip you take.",
+        "The planet we live on.",
+        "A place where travellers pay money to sleep for the night."
+      ],
+      "answer": "A picture made with a camera.",
+      "explain": "photo：照片。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w12-a",
+      "unitId": "gz-5a-u6",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To sit on a bike or a horse and make it move; also the trip you take.",
+      "options": [
+        "gz-5a-u6-w11",
+        "gz-5a-u6-w09",
+        "gz-5a-u6-w12",
+        "gz-5a-u6-w02"
+      ],
+      "answer": "gz-5a-u6-w12",
+      "explain": "ride：旅途；骑。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u6-w12-b",
+      "unitId": "gz-5a-u6",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "ride",
+      "options": [
+        "The planet we live on.",
+        "A picture made with a camera.",
+        "To sit on a bike or a horse and make it move; also the trip you take.",
+        "A place where people grow food or keep animals."
+      ],
+      "answer": "To sit on a bike or a horse and make it move; also the trip you take.",
+      "explain": "ride：旅途；骑。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w01-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To make a picture with a pencil, pen or crayon.",
+      "options": [
+        "gz-5a-u7-w08",
+        "gz-5a-u7-w07",
+        "gz-5a-u7-w01",
+        "gz-5a-u7-w03"
+      ],
+      "answer": "gz-5a-u7-w01",
+      "explain": "draw：画。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w01-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "draw",
+      "options": [
+        "Not wet; with no water in or on it.",
+        "From one end of something to the other, following its line.",
+        "To make a picture with a pencil, pen or crayon.",
+        "An opening or empty space in something."
+      ],
+      "answer": "To make a picture with a pencil, pen or crayon.",
+      "explain": "draw：画。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w02-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To divide something into pieces with scissors or a knife.",
+      "options": [
+        "gz-5a-u7-w02",
+        "gz-5a-u7-w07",
+        "gz-5a-u7-w05",
+        "gz-5a-u7-w08"
+      ],
+      "answer": "gz-5a-u7-w02",
+      "explain": "cut：切；割。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w02-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "cut",
+      "options": [
+        "To divide something into pieces with scissors or a knife.",
+        "Not wet; with no water in or on it.",
+        "An opening or empty space in something.",
+        "A container for drinks, usually made of glass or plastic."
+      ],
+      "answer": "To divide something into pieces with scissors or a knife.",
+      "explain": "cut：切；割。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w03-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "From one end of something to the other, following its line.",
+      "options": [
+        "gz-5a-u7-w11",
+        "gz-5a-u7-w03",
+        "gz-5a-u7-w07",
+        "gz-5a-u7-w01"
+      ],
+      "answer": "gz-5a-u7-w03",
+      "explain": "along：沿着。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w03-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "along",
+      "options": [
+        "From one end of something to the other, following its line.",
+        "A flat, round dish we put food on.",
+        "An opening or empty space in something.",
+        "To make a picture with a pencil, pen or crayon."
+      ],
+      "answer": "From one end of something to the other, following its line.",
+      "explain": "along：沿着。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w04-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A thing that holds food for birds or other animals.",
+      "options": [
+        "gz-5a-u7-w10",
+        "gz-5a-u7-w04",
+        "gz-5a-u7-w03",
+        "gz-5a-u7-w02"
+      ],
+      "answer": "gz-5a-u7-w04",
+      "explain": "feeder：喂食器。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w04-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "feeder",
+      "options": [
+        "A sticky thing we use to join two things together.",
+        "From one end of something to the other, following its line.",
+        "To divide something into pieces with scissors or a knife.",
+        "A thing that holds food for birds or other animals."
+      ],
+      "answer": "A thing that holds food for birds or other animals.",
+      "explain": "feeder：喂食器。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w05-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A container for drinks, usually made of glass or plastic.",
+      "options": [
+        "gz-5a-u7-w01",
+        "gz-5a-u7-w07",
+        "gz-5a-u7-w05",
+        "gz-5a-u7-w02"
+      ],
+      "answer": "gz-5a-u7-w05",
+      "explain": "bottle：瓶子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w05-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "bottle",
+      "options": [
+        "An opening or empty space in something.",
+        "To divide something into pieces with scissors or a knife.",
+        "To make a picture with a pencil, pen or crayon.",
+        "A container for drinks, usually made of glass or plastic."
+      ],
+      "answer": "A container for drinks, usually made of glass or plastic.",
+      "explain": "bottle：瓶子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w06-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "A light, man-made material used to make bottles, toys and many things.",
+      "options": [
+        "gz-5a-u7-w06",
+        "gz-5a-u7-w05",
+        "gz-5a-u7-w02",
+        "gz-5a-u7-w03"
+      ],
+      "answer": "gz-5a-u7-w06",
+      "explain": "plastic：塑料的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w06-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "plastic",
+      "options": [
+        "To divide something into pieces with scissors or a knife.",
+        "From one end of something to the other, following its line.",
+        "A container for drinks, usually made of glass or plastic.",
+        "A light, man-made material used to make bottles, toys and many things."
+      ],
+      "answer": "A light, man-made material used to make bottles, toys and many things.",
+      "explain": "plastic：塑料的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w07-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "An opening or empty space in something.",
+      "options": [
+        "gz-5a-u7-w10",
+        "gz-5a-u7-w07",
+        "gz-5a-u7-w05",
+        "gz-5a-u7-w01"
+      ],
+      "answer": "gz-5a-u7-w07",
+      "explain": "hole：洞。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w07-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "hole",
+      "options": [
+        "An opening or empty space in something.",
+        "A container for drinks, usually made of glass or plastic.",
+        "A sticky thing we use to join two things together.",
+        "To make a picture with a pencil, pen or crayon."
+      ],
+      "answer": "An opening or empty space in something.",
+      "explain": "hole：洞。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w08-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Not wet; with no water in or on it.",
+      "options": [
+        "gz-5a-u7-w10",
+        "gz-5a-u7-w05",
+        "gz-5a-u7-w08",
+        "gz-5a-u7-w04"
+      ],
+      "answer": "gz-5a-u7-w08",
+      "explain": "dry：干燥的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w08-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "dry",
+      "options": [
+        "A sticky thing we use to join two things together.",
+        "A thing that holds food for birds or other animals.",
+        "A container for drinks, usually made of glass or plastic.",
+        "Not wet; with no water in or on it."
+      ],
+      "answer": "Not wet; with no water in or on it.",
+      "explain": "dry：干燥的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w09-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "With a lot of wind blowing.",
+      "options": [
+        "gz-5a-u7-w04",
+        "gz-5a-u7-w11",
+        "gz-5a-u7-w09",
+        "gz-5a-u7-w06"
+      ],
+      "answer": "gz-5a-u7-w09",
+      "explain": "windy：多风的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w09-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "windy",
+      "options": [
+        "A light, man-made material used to make bottles, toys and many things.",
+        "With a lot of wind blowing.",
+        "A flat, round dish we put food on.",
+        "A thing that holds food for birds or other animals."
+      ],
+      "answer": "With a lot of wind blowing.",
+      "explain": "windy：多风的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w10-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A sticky thing we use to join two things together.",
+      "options": [
+        "gz-5a-u7-w02",
+        "gz-5a-u7-w10",
+        "gz-5a-u7-w09",
+        "gz-5a-u7-w01"
+      ],
+      "answer": "gz-5a-u7-w10",
+      "explain": "glue：黏合；胶水。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w10-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "glue",
+      "options": [
+        "A sticky thing we use to join two things together.",
+        "To divide something into pieces with scissors or a knife.",
+        "With a lot of wind blowing.",
+        "To make a picture with a pencil, pen or crayon."
+      ],
+      "answer": "A sticky thing we use to join two things together.",
+      "explain": "glue：黏合；胶水。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w11-a",
+      "unitId": "gz-5a-u7",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A flat, round dish we put food on.",
+      "options": [
+        "gz-5a-u7-w09",
+        "gz-5a-u7-w04",
+        "gz-5a-u7-w05",
+        "gz-5a-u7-w11"
+      ],
+      "answer": "gz-5a-u7-w11",
+      "explain": "plate：盘子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-u7-w11-b",
+      "unitId": "gz-5a-u7",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "plate",
+      "options": [
+        "With a lot of wind blowing.",
+        "A container for drinks, usually made of glass or plastic.",
+        "A thing that holds food for birds or other animals.",
+        "A flat, round dish we put food on."
+      ],
+      "answer": "A flat, round dish we put food on.",
+      "explain": "plate：盘子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w01-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To sleep outside in a tent; also the place with tents.",
+      "options": [
+        "gz-5a-re-w06",
+        "gz-5a-re-w10",
+        "gz-5a-re-w09",
+        "gz-5a-re-w01"
+      ],
+      "answer": "gz-5a-re-w01",
+      "explain": "camp：露营。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w01-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "camp",
+      "options": [
+        "A long, thick, strong string.",
+        "To sleep outside in a tent; also the place with tents.",
+        "A large place with many trees growing close together.",
+        "A tool we use to write with ink."
+      ],
+      "answer": "To sleep outside in a tent; also the place with tents.",
+      "explain": "camp：露营。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w02-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "To take a long walk in the countryside or in the hills.",
+      "options": [
+        "gz-5a-re-w02",
+        "gz-5a-re-w06",
+        "gz-5a-re-w01",
+        "gz-5a-re-w07"
+      ],
+      "answer": "gz-5a-re-w02",
+      "explain": "hike：远足。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w02-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "hike",
+      "options": [
+        "To sleep outside in a tent; also the place with tents.",
+        "A large place with many trees growing close together.",
+        "To take a long walk in the countryside or in the hills.",
+        "Going a long way down; not shallow."
+      ],
+      "answer": "To take a long walk in the countryside or in the hills.",
+      "explain": "hike：远足。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w03-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A small mountain; high land that is easy to climb.",
+      "options": [
+        "gz-5a-re-w06",
+        "gz-5a-re-w10",
+        "gz-5a-re-w03",
+        "gz-5a-re-w08"
+      ],
+      "answer": "gz-5a-re-w03",
+      "explain": "hill：小山。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w03-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "hill",
+      "options": [
+        "A large place with many trees growing close together.",
+        "A tool we use to write with ink.",
+        "A small mountain; high land that is easy to climb.",
+        "A round, deep dish we use for rice, soup or noodles."
+      ],
+      "answer": "A small mountain; high land that is easy to climb.",
+      "explain": "hill：小山。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w04-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 2,
+      "prompt": "Of the place near where you are or where you live.",
+      "options": [
+        "gz-5a-re-w08",
+        "gz-5a-re-w04",
+        "gz-5a-re-w02",
+        "gz-5a-re-w10"
+      ],
+      "answer": "gz-5a-re-w04",
+      "explain": "local：当地的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w04-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 2,
+      "prompt": "local",
+      "options": [
+        "To take a long walk in the countryside or in the hills.",
+        "Of the place near where you are or where you live.",
+        "A round, deep dish we use for rice, soup or noodles.",
+        "A tool we use to write with ink."
+      ],
+      "answer": "Of the place near where you are or where you live.",
+      "explain": "local：当地的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w05-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A long stream of water that flows to the sea.",
+      "options": [
+        "gz-5a-re-w07",
+        "gz-5a-re-w05",
+        "gz-5a-re-w02",
+        "gz-5a-re-w08"
+      ],
+      "answer": "gz-5a-re-w05",
+      "explain": "river：河。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w05-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "river",
+      "options": [
+        "To take a long walk in the countryside or in the hills.",
+        "Going a long way down; not shallow.",
+        "A long stream of water that flows to the sea.",
+        "A round, deep dish we use for rice, soup or noodles."
+      ],
+      "answer": "A long stream of water that flows to the sea.",
+      "explain": "river：河。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w06-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A large place with many trees growing close together.",
+      "options": [
+        "gz-5a-re-w04",
+        "gz-5a-re-w02",
+        "gz-5a-re-w06",
+        "gz-5a-re-w08"
+      ],
+      "answer": "gz-5a-re-w06",
+      "explain": "forest：森林。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w06-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "forest",
+      "options": [
+        "A round, deep dish we use for rice, soup or noodles.",
+        "A large place with many trees growing close together.",
+        "To take a long walk in the countryside or in the hills.",
+        "Of the place near where you are or where you live."
+      ],
+      "answer": "A large place with many trees growing close together.",
+      "explain": "forest：森林。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w07-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "Going a long way down; not shallow.",
+      "options": [
+        "gz-5a-re-w07",
+        "gz-5a-re-w06",
+        "gz-5a-re-w03",
+        "gz-5a-re-w04"
+      ],
+      "answer": "gz-5a-re-w07",
+      "explain": "deep：深的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w07-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "deep",
+      "options": [
+        "A small mountain; high land that is easy to climb.",
+        "Of the place near where you are or where you live.",
+        "Going a long way down; not shallow.",
+        "A large place with many trees growing close together."
+      ],
+      "answer": "Going a long way down; not shallow.",
+      "explain": "deep：深的。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w08-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A round, deep dish we use for rice, soup or noodles.",
+      "options": [
+        "gz-5a-re-w08",
+        "gz-5a-re-w11",
+        "gz-5a-re-w02",
+        "gz-5a-re-w03"
+      ],
+      "answer": "gz-5a-re-w08",
+      "explain": "bowl：碗；盆。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w08-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "bowl",
+      "options": [
+        "A round, deep dish we use for rice, soup or noodles.",
+        "A hard, clear material you can see through; windows are made of it.",
+        "To take a long walk in the countryside or in the hills.",
+        "A small mountain; high land that is easy to climb."
+      ],
+      "answer": "A round, deep dish we use for rice, soup or noodles.",
+      "explain": "bowl：碗；盆。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w09-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A long, thick, strong string.",
+      "options": [
+        "gz-5a-re-w05",
+        "gz-5a-re-w02",
+        "gz-5a-re-w09",
+        "gz-5a-re-w10"
+      ],
+      "answer": "gz-5a-re-w09",
+      "explain": "rope：绳子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w09-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "rope",
+      "options": [
+        "A long stream of water that flows to the sea.",
+        "A long, thick, strong string.",
+        "A tool we use to write with ink.",
+        "To take a long walk in the countryside or in the hills."
+      ],
+      "answer": "A long, thick, strong string.",
+      "explain": "rope：绳子。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w10-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A tool we use to write with ink.",
+      "options": [
+        "gz-5a-re-w11",
+        "gz-5a-re-w08",
+        "gz-5a-re-w10",
+        "gz-5a-re-w07"
+      ],
+      "answer": "gz-5a-re-w10",
+      "explain": "pen：钢笔。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w10-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "pen",
+      "options": [
+        "A round, deep dish we use for rice, soup or noodles.",
+        "A tool we use to write with ink.",
+        "A hard, clear material you can see through; windows are made of it.",
+        "Going a long way down; not shallow."
+      ],
+      "answer": "A tool we use to write with ink.",
+      "explain": "pen：钢笔。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w11-a",
+      "unitId": "gz-5a-re",
+      "kind": "def2word",
+      "difficulty": 1,
+      "prompt": "A hard, clear material you can see through; windows are made of it.",
+      "options": [
+        "gz-5a-re-w02",
+        "gz-5a-re-w01",
+        "gz-5a-re-w04",
+        "gz-5a-re-w11"
+      ],
+      "answer": "gz-5a-re-w11",
+      "explain": "glass：玻璃。结合英文释义理解并记忆。"
+    },
+    {
+      "id": "q-gz-5a-re-w11-b",
+      "unitId": "gz-5a-re",
+      "kind": "word2def",
+      "difficulty": 1,
+      "prompt": "glass",
+      "options": [
+        "To sleep outside in a tent; also the place with tents.",
+        "Of the place near where you are or where you live.",
+        "To take a long walk in the countryside or in the hills.",
+        "A hard, clear material you can see through; windows are made of it."
+      ],
+      "answer": "A hard, clear material you can see through; windows are made of it.",
+      "explain": "glass：玻璃。结合英文释义理解并记忆。"
+    }
+  ]
+}

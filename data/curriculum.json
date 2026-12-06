@@ -1,0 +1,21 @@
+{
+  "brand": {
+    "name": "一页学习社",
+    "nameEn": "ONE PAGE ENGLISH",
+    "product": "每日英语闯关",
+    "slogan": "每天一页，进步一点。"
+  },
+  "grades": [
+    { "id": 5, "label": "五年级" }
+  ],
+  "textbooks": [
+    {
+      "id": "gz-jkb",
+      "label": "教科版英语（广州使用）",
+      "grade": 5,
+      "terms": [
+        { "id": "5a", "label": "五年级上册（2022课标版）", "unitIds": ["gz-5a-u1", "gz-5a-u2", "gz-5a-u3", "gz-5a-u4", "gz-5a-u5", "gz-5a-u6", "gz-5a-u7", "gz-5a-re"] }
+      ]
+    }
+  ]
+}

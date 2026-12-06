@@ -1,0 +1,64 @@
+/* 基础样式 */
+* { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html { font-size: 16px; }
+
+body {
+  font-family: var(--font-zh);
+  background: var(--paper);
+  color: var(--ink);
+  line-height: 1.6;
+  /* 纸张纹理 */
+  background-image:
+    radial-gradient(rgba(68,81,61,.028) 1px, transparent 1px),
+    radial-gradient(rgba(68,81,61,.02) 1px, transparent 1px);
+  background-size: 26px 26px, 13px 13px;
+  background-position: 0 0, 7px 9px;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.en, button, input, .word-en { font-family: var(--font-en), var(--font-zh); }
+
+#app {
+  max-width: 860px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 0 18px calc(var(--nav-h) + 28px);
+  position: relative;
+}
+
+@media (min-width: 720px) {
+  #app { padding-left: 28px; padding-right: 28px; }
+}
+
+h1, h2, h3, h4 { line-height: 1.35; font-weight: 700; }
+
+button {
+  font-family: inherit;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  color: var(--ink);
+  background: none;
+}
+
+button:disabled { opacity: .45; cursor: not-allowed; }
+
+img, svg { display: block; max-width: 100%; }
+
+[hidden] { display: none !important; }
+
+/* 减少动画偏好 */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+body.reduce-motion *, body.reduce-motion *::before, body.reduce-motion *::after {
+  animation-duration: .01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: .01ms !important;
+}

@@ -1,0 +1,1831 @@
+{
+  "note": "音频时间戳已于 2026-12-03 通过波形校对工具人工核对；verified=true 表示已校对。",
+  "files": {
+    "wordlist": {
+      "path": "assets/audio/word-list.mp3",
+      "label": "Word List（教材词汇）"
+    },
+    "chunks": {
+      "path": "assets/audio/chunks-and-sentence-stems.mp3",
+      "label": "Chunks and Sentence Stems（语块句型）"
+    }
+  },
+  "segments": {
+    "wl-001": {
+      "file": "wordlist",
+      "start": 8.75,
+      "end": 9.55,
+      "wait": 0,
+      "verified": true,
+      "text": "read"
+    },
+    "wl-002": {
+      "file": "wordlist",
+      "start": 11.65,
+      "end": 12.45,
+      "wait": 0,
+      "verified": true,
+      "text": "loud"
+    },
+    "wl-003": {
+      "file": "wordlist",
+      "start": 14.82,
+      "end": 16.25,
+      "wait": 0,
+      "verified": true,
+      "text": "sentence"
+    },
+    "wl-004": {
+      "file": "wordlist",
+      "start": 18,
+      "end": 19.12,
+      "wait": 0,
+      "verified": true,
+      "text": "anything"
+    },
+    "wl-005": {
+      "file": "wordlist",
+      "start": 20.58,
+      "end": 21.59,
+      "wait": 0,
+      "verified": true,
+      "text": "fall"
+    },
+    "wl-006": {
+      "file": "wordlist",
+      "start": 22.91,
+      "end": 24.14,
+      "wait": 0,
+      "verified": true,
+      "text": "something"
+    },
+    "wl-007": {
+      "file": "wordlist",
+      "start": 25.97,
+      "end": 26.86,
+      "wait": 0,
+      "verified": true,
+      "text": "kid"
+    },
+    "wl-008": {
+      "file": "wordlist",
+      "start": 28.48,
+      "end": 29.67,
+      "wait": 0,
+      "verified": true,
+      "text": "bedroom"
+    },
+    "wl-009": {
+      "file": "wordlist",
+      "start": 31.33,
+      "end": 32.29,
+      "wait": 0,
+      "verified": true,
+      "text": "worry"
+    },
+    "wl-010": {
+      "file": "wordlist",
+      "start": 33.7,
+      "end": 35.25,
+      "wait": 0,
+      "verified": true,
+      "text": "few"
+    },
+    "wl-011": {
+      "file": "wordlist",
+      "start": 36.35,
+      "end": 37.33,
+      "wait": 0,
+      "verified": true,
+      "text": "find"
+    },
+    "wl-012": {
+      "file": "wordlist",
+      "start": 44,
+      "end": 45.34,
+      "wait": 0,
+      "verified": true,
+      "text": "science"
+    },
+    "wl-013": {
+      "file": "wordlist",
+      "start": 46.66,
+      "end": 47.65,
+      "wait": 0,
+      "verified": true,
+      "text": "fair"
+    },
+    "wl-014": {
+      "file": "wordlist",
+      "start": 49.41,
+      "end": 50.56,
+      "wait": 0,
+      "verified": true,
+      "text": "skill"
+    },
+    "wl-015": {
+      "file": "wordlist",
+      "start": 51.85,
+      "end": 53.19,
+      "wait": 0,
+      "verified": true,
+      "text": "chance"
+    },
+    "wl-016": {
+      "file": "wordlist",
+      "start": 54.57,
+      "end": 55.66,
+      "wait": 0,
+      "verified": true,
+      "text": "become"
+    },
+    "wl-017": {
+      "file": "wordlist",
+      "start": 57.01,
+      "end": 58.02,
+      "wait": 0,
+      "verified": true,
+      "text": "robot"
+    },
+    "wl-018": {
+      "file": "wordlist",
+      "start": 59.59,
+      "end": 60.76,
+      "wait": 0,
+      "verified": true,
+      "text": "mind"
+    },
+    "wl-019": {
+      "file": "wordlist",
+      "start": 62.16,
+      "end": 63.06,
+      "wait": 0,
+      "verified": true,
+      "text": "wear"
+    },
+    "wl-020": {
+      "file": "wordlist",
+      "start": 64.74,
+      "end": 65.83,
+      "wait": 0,
+      "verified": true,
+      "text": "advice"
+    },
+    "wl-021": {
+      "file": "wordlist",
+      "start": 67.39,
+      "end": 68.76,
+      "wait": 0,
+      "verified": true,
+      "text": "besides"
+    },
+    "wl-022": {
+      "file": "wordlist",
+      "start": 70.35,
+      "end": 71.61,
+      "wait": 0,
+      "verified": true,
+      "text": "interesting"
+    },
+    "wl-023": {
+      "file": "wordlist",
+      "start": 72.94,
+      "end": 74.17,
+      "wait": 0,
+      "verified": true,
+      "text": "seem"
+    },
+    "wl-024": {
+      "file": "wordlist",
+      "start": 75.74,
+      "end": 76.67,
+      "wait": 0,
+      "verified": true,
+      "text": "front"
+    },
+    "wl-025": {
+      "file": "wordlist",
+      "start": 78.25,
+      "end": 79.16,
+      "wait": 0,
+      "verified": true,
+      "text": "win"
+    },
+    "wl-026": {
+      "file": "wordlist",
+      "start": 85.32,
+      "end": 86.37,
+      "wait": 0,
+      "verified": true,
+      "text": "ill"
+    },
+    "wl-027": {
+      "file": "wordlist",
+      "start": 87.46,
+      "end": 88.53,
+      "wait": 0,
+      "verified": true,
+      "text": "bad"
+    },
+    "wl-028": {
+      "file": "wordlist",
+      "start": 89.82,
+      "end": 90.72,
+      "wait": 0,
+      "verified": true,
+      "text": "pet"
+    },
+    "wl-029": {
+      "file": "wordlist",
+      "start": 91.96,
+      "end": 92.96,
+      "wait": 0,
+      "verified": true,
+      "text": "wrong"
+    },
+    "wl-030": {
+      "file": "wordlist",
+      "start": 94.38,
+      "end": 95.31,
+      "wait": 0,
+      "verified": true,
+      "text": "miss"
+    },
+    "wl-031": {
+      "file": "wordlist",
+      "start": 96.56,
+      "end": 97.81,
+      "wait": 0,
+      "verified": true,
+      "text": "hometown"
+    },
+    "wl-032": {
+      "file": "wordlist",
+      "start": 99.18,
+      "end": 100.09,
+      "wait": 0,
+      "verified": true,
+      "text": "sad"
+    },
+    "wl-033": {
+      "file": "wordlist",
+      "start": 101.19,
+      "end": 102.43,
+      "wait": 0,
+      "verified": true,
+      "text": "lose"
+    },
+    "wl-034": {
+      "file": "wordlist",
+      "start": 103.79,
+      "end": 104.97,
+      "wait": 0,
+      "verified": true,
+      "text": "believe"
+    },
+    "wl-035": {
+      "file": "wordlist",
+      "start": 106.25,
+      "end": 107.49,
+      "wait": 0,
+      "verified": true,
+      "text": "grade"
+    },
+    "wl-036": {
+      "file": "wordlist",
+      "start": 108.65,
+      "end": 109.66,
+      "wait": 0,
+      "verified": true,
+      "text": "difficult"
+    },
+    "wl-037": {
+      "file": "wordlist",
+      "start": 111.01,
+      "end": 112.03,
+      "wait": 0,
+      "verified": true,
+      "text": "study"
+    },
+    "wl-038": {
+      "file": "wordlist",
+      "start": 113.6,
+      "end": 115.21,
+      "wait": 0,
+      "verified": true,
+      "text": "understanding"
+    },
+    "wl-039": {
+      "file": "wordlist",
+      "start": 116.67,
+      "end": 117.76,
+      "wait": 0,
+      "verified": true,
+      "text": "space"
+    },
+    "wl-040": {
+      "file": "wordlist",
+      "start": 119.04,
+      "end": 120.1,
+      "wait": 0,
+      "verified": true,
+      "text": "hurt"
+    },
+    "wl-041": {
+      "file": "wordlist",
+      "start": 121.5,
+      "end": 122.53,
+      "wait": 0,
+      "verified": true,
+      "text": "very"
+    },
+    "wl-042": {
+      "file": "wordlist",
+      "start": 129.05,
+      "end": 129.99,
+      "wait": 0,
+      "verified": true,
+      "text": "heavy"
+    },
+    "wl-043": {
+      "file": "wordlist",
+      "start": 131.35,
+      "end": 132.25,
+      "wait": 0,
+      "verified": true,
+      "text": "bring"
+    },
+    "wl-044": {
+      "file": "wordlist",
+      "start": 133.53,
+      "end": 134.94,
+      "wait": 0,
+      "verified": true,
+      "text": "inside"
+    },
+    "wl-045": {
+      "file": "wordlist",
+      "start": 136.19,
+      "end": 137.08,
+      "wait": 0,
+      "verified": true,
+      "text": "report"
+    },
+    "wl-046": {
+      "file": "wordlist",
+      "start": 138.54,
+      "end": 139.75,
+      "wait": 0,
+      "verified": true,
+      "text": "follow"
+    },
+    "wl-047": {
+      "file": "wordlist",
+      "start": 141.09,
+      "end": 142.16,
+      "wait": 0,
+      "verified": true,
+      "text": "happen"
+    },
+    "wl-048": {
+      "file": "wordlist",
+      "start": 143.99,
+      "end": 145.29,
+      "wait": 0,
+      "verified": true,
+      "text": "outside"
+    },
+    "wl-049": {
+      "file": "wordlist",
+      "start": 147.06,
+      "end": 147.93,
+      "wait": 0,
+      "verified": true,
+      "text": "safe"
+    },
+    "wl-050": {
+      "file": "wordlist",
+      "start": 149.41,
+      "end": 150.59,
+      "wait": 0,
+      "verified": true,
+      "text": "usually"
+    },
+    "wl-051": {
+      "file": "wordlist",
+      "start": 151.79,
+      "end": 152.77,
+      "wait": 0,
+      "verified": true,
+      "text": "land"
+    },
+    "wl-052": {
+      "file": "wordlist",
+      "start": 159.57,
+      "end": 160.61,
+      "wait": 0,
+      "verified": true,
+      "text": "low"
+    },
+    "wl-053": {
+      "file": "wordlist",
+      "start": 161.72,
+      "end": 162.94,
+      "wait": 0,
+      "verified": true,
+      "text": "high"
+    },
+    "wl-054": {
+      "file": "wordlist",
+      "start": 164.37,
+      "end": 165.17,
+      "wait": 0,
+      "verified": true,
+      "text": "degree"
+    },
+    "wl-055": {
+      "file": "wordlist",
+      "start": 166.84,
+      "end": 167.64,
+      "wait": 0,
+      "verified": true,
+      "text": "below"
+    },
+    "wl-056": {
+      "file": "wordlist",
+      "start": 169.22,
+      "end": 170.21,
+      "wait": 0,
+      "verified": true,
+      "text": "cap"
+    },
+    "wl-057": {
+      "file": "wordlist",
+      "start": 171.42,
+      "end": 172.5,
+      "wait": 0,
+      "verified": true,
+      "text": "skirt"
+    },
+    "wl-058": {
+      "file": "wordlist",
+      "start": 173.36,
+      "end": 174.49,
+      "wait": 0,
+      "verified": true,
+      "text": "pair"
+    },
+    "wl-059": {
+      "file": "wordlist",
+      "start": 175.64,
+      "end": 176.87,
+      "wait": 0,
+      "verified": true,
+      "text": "shorts"
+    },
+    "wl-060": {
+      "file": "wordlist",
+      "start": 177.96,
+      "end": 179.14,
+      "wait": 0,
+      "verified": true,
+      "text": "cloudy"
+    },
+    "wl-061": {
+      "file": "wordlist",
+      "start": 180.34,
+      "end": 181.8,
+      "wait": 0,
+      "verified": true,
+      "text": "temperature"
+    },
+    "wl-062": {
+      "file": "wordlist",
+      "start": 183.08,
+      "end": 184.17,
+      "wait": 0,
+      "verified": true,
+      "text": "hat"
+    },
+    "wl-063": {
+      "file": "wordlist",
+      "start": 185.45,
+      "end": 186.55,
+      "wait": 0,
+      "verified": true,
+      "text": "scarf"
+    },
+    "wl-064": {
+      "file": "wordlist",
+      "start": 187.6,
+      "end": 188.68,
+      "wait": 0,
+      "verified": true,
+      "text": "sunny"
+    },
+    "wl-065": {
+      "file": "wordlist",
+      "start": 189.79,
+      "end": 190.79,
+      "wait": 0,
+      "verified": true,
+      "text": "may"
+    },
+    "wl-066": {
+      "file": "wordlist",
+      "start": 197,
+      "end": 198.5,
+      "wait": 0,
+      "verified": true,
+      "text": "astronaut"
+    },
+    "wl-067": {
+      "file": "wordlist",
+      "start": 199.52,
+      "end": 200.66,
+      "wait": 0,
+      "verified": true,
+      "text": "farm"
+    },
+    "wl-068": {
+      "file": "wordlist",
+      "start": 202.05,
+      "end": 203.26,
+      "wait": 0,
+      "verified": true,
+      "text": "travel"
+    },
+    "wl-069": {
+      "file": "wordlist",
+      "start": 204.77,
+      "end": 206.08,
+      "wait": 0,
+      "verified": true,
+      "text": "country"
+    },
+    "wl-070": {
+      "file": "wordlist",
+      "start": 207.45,
+      "end": 208.48,
+      "wait": 0,
+      "verified": true,
+      "text": "future"
+    },
+    "wl-071": {
+      "file": "wordlist",
+      "start": 209.68,
+      "end": 210.48,
+      "wait": 0,
+      "verified": true,
+      "text": "bag"
+    },
+    "wl-072": {
+      "file": "wordlist",
+      "start": 211.79,
+      "end": 212.89,
+      "wait": 0,
+      "verified": true,
+      "text": "moon"
+    },
+    "wl-073": {
+      "file": "wordlist",
+      "start": 214.25,
+      "end": 215.45,
+      "wait": 0,
+      "verified": true,
+      "text": "life"
+    },
+    "wl-074": {
+      "file": "wordlist",
+      "start": 216.6,
+      "end": 217.6,
+      "wait": 0,
+      "verified": true,
+      "text": "Earth"
+    },
+    "wl-075": {
+      "file": "wordlist",
+      "start": 219.01,
+      "end": 220.22,
+      "wait": 0,
+      "verified": true,
+      "text": "hotel"
+    },
+    "wl-076": {
+      "file": "wordlist",
+      "start": 221.38,
+      "end": 222.59,
+      "wait": 0,
+      "verified": true,
+      "text": "photo"
+    },
+    "wl-077": {
+      "file": "wordlist",
+      "start": 223.71,
+      "end": 224.79,
+      "wait": 0,
+      "verified": true,
+      "text": "ride"
+    },
+    "wl-078": {
+      "file": "wordlist",
+      "start": 230.56,
+      "end": 231.71,
+      "wait": 0,
+      "verified": true,
+      "text": "draw"
+    },
+    "wl-079": {
+      "file": "wordlist",
+      "start": 232.75,
+      "end": 233.55,
+      "wait": 0,
+      "verified": true,
+      "text": "cut"
+    },
+    "wl-080": {
+      "file": "wordlist",
+      "start": 235.01,
+      "end": 236.24,
+      "wait": 0,
+      "verified": true,
+      "text": "along"
+    },
+    "wl-081": {
+      "file": "wordlist",
+      "start": 237.2,
+      "end": 238.3,
+      "wait": 0,
+      "verified": true,
+      "text": "feeder"
+    },
+    "wl-082": {
+      "file": "wordlist",
+      "start": 239.68,
+      "end": 240.89,
+      "wait": 0,
+      "verified": true,
+      "text": "bottle"
+    },
+    "wl-083": {
+      "file": "wordlist",
+      "start": 242.26,
+      "end": 243.81,
+      "wait": 0,
+      "verified": true,
+      "text": "plastic"
+    },
+    "wl-084": {
+      "file": "wordlist",
+      "start": 244.66,
+      "end": 245.84,
+      "wait": 0,
+      "verified": true,
+      "text": "hole"
+    },
+    "wl-085": {
+      "file": "wordlist",
+      "start": 246.96,
+      "end": 248.12,
+      "wait": 0,
+      "verified": true,
+      "text": "dry"
+    },
+    "wl-086": {
+      "file": "wordlist",
+      "start": 249.18,
+      "end": 250.38,
+      "wait": 0,
+      "verified": true,
+      "text": "windy"
+    },
+    "wl-087": {
+      "file": "wordlist",
+      "start": 251.54,
+      "end": 252.74,
+      "wait": 0,
+      "verified": true,
+      "text": "glue"
+    },
+    "wl-088": {
+      "file": "wordlist",
+      "start": 253.75,
+      "end": 254.88,
+      "wait": 0,
+      "verified": true,
+      "text": "plate"
+    },
+    "wl-089": {
+      "file": "wordlist",
+      "start": 260.41,
+      "end": 261.5,
+      "wait": 0,
+      "verified": true,
+      "text": "camp"
+    },
+    "wl-090": {
+      "file": "wordlist",
+      "start": 262.46,
+      "end": 263.66,
+      "wait": 0,
+      "verified": true,
+      "text": "hike"
+    },
+    "wl-091": {
+      "file": "wordlist",
+      "start": 265.02,
+      "end": 265.82,
+      "wait": 0,
+      "verified": true,
+      "text": "hill"
+    },
+    "wl-092": {
+      "file": "wordlist",
+      "start": 267.23,
+      "end": 268.43,
+      "wait": 0,
+      "verified": true,
+      "text": "local"
+    },
+    "wl-093": {
+      "file": "wordlist",
+      "start": 269.67,
+      "end": 270.47,
+      "wait": 0,
+      "verified": true,
+      "text": "river"
+    },
+    "wl-094": {
+      "file": "wordlist",
+      "start": 272.04,
+      "end": 273.09,
+      "wait": 0,
+      "verified": true,
+      "text": "forest"
+    },
+    "wl-095": {
+      "file": "wordlist",
+      "start": 274.06,
+      "end": 274.86,
+      "wait": 0,
+      "verified": true,
+      "text": "deep"
+    },
+    "wl-096": {
+      "file": "wordlist",
+      "start": 276.2,
+      "end": 277.18,
+      "wait": 0,
+      "verified": true,
+      "text": "bowl"
+    },
+    "wl-097": {
+      "file": "wordlist",
+      "start": 278.29,
+      "end": 279.39,
+      "wait": 0,
+      "verified": true,
+      "text": "rope"
+    },
+    "wl-098": {
+      "file": "wordlist",
+      "start": 280.37,
+      "end": 281.46,
+      "wait": 0,
+      "verified": true,
+      "text": "pen"
+    },
+    "wl-099": {
+      "file": "wordlist",
+      "start": 282.43,
+      "end": 283.6,
+      "wait": 0,
+      "verified": true,
+      "text": "glass"
+    },
+    "cs-100": {
+      "file": "chunks",
+      "start": 8.88,
+      "end": 11.43,
+      "wait": 0,
+      "verified": true,
+      "text": "learn words in chunks"
+    },
+    "cs-101": {
+      "file": "chunks",
+      "start": 13.07,
+      "end": 14.95,
+      "wait": 0,
+      "verified": true,
+      "text": "use pictures"
+    },
+    "cs-102": {
+      "file": "chunks",
+      "start": 16.65,
+      "end": 19.3,
+      "wait": 0,
+      "verified": true,
+      "text": "look them up in the dictionary"
+    },
+    "cs-103": {
+      "file": "chunks",
+      "start": 21.45,
+      "end": 26.91,
+      "wait": 0,
+      "verified": true,
+      "text": "make stories/jokes"
+    },
+    "cs-104": {
+      "file": "chunks",
+      "start": 29.14,
+      "end": 31.39,
+      "wait": 0,
+      "verified": true,
+      "text": "practise with others"
+    },
+    "cs-105": {
+      "file": "chunks",
+      "start": 33.47,
+      "end": 35.81,
+      "wait": 0,
+      "verified": true,
+      "text": "read them out loud"
+    },
+    "cs-106": {
+      "file": "chunks",
+      "start": 37.85,
+      "end": 40.78,
+      "wait": 0,
+      "verified": true,
+      "text": "make word cards with pictures"
+    },
+    "cs-107": {
+      "file": "chunks",
+      "start": 42.64,
+      "end": 44.64,
+      "wait": 0,
+      "verified": true,
+      "text": "put chunks together"
+    },
+    "cs-108": {
+      "file": "chunks",
+      "start": 47.02,
+      "end": 48.8,
+      "wait": 0,
+      "verified": true,
+      "text": "keep in mind"
+    },
+    "cs-109": {
+      "file": "chunks",
+      "start": 50.84,
+      "end": 53.89,
+      "wait": 0,
+      "verified": true,
+      "text": "How do you learn English words?"
+    },
+    "cs-110": {
+      "file": "chunks",
+      "start": 55.82,
+      "end": 59.15,
+      "wait": 0,
+      "verified": true,
+      "text": "I like to learn words in chunks."
+    },
+    "cs-111": {
+      "file": "chunks",
+      "start": 61.72,
+      "end": 63.47,
+      "wait": 0,
+      "verified": true,
+      "text": "Every time I ..."
+    },
+    "cs-112": {
+      "file": "chunks",
+      "start": 66.3,
+      "end": 68.85,
+      "wait": 0,
+      "verified": true,
+      "text": "I find it useful to ..."
+    },
+    "cs-113": {
+      "file": "chunks",
+      "start": 71.55,
+      "end": 73.35,
+      "wait": 0,
+      "verified": true,
+      "text": "What should I do?"
+    },
+    "cs-114": {
+      "file": "chunks",
+      "start": 75.84,
+      "end": 77.83,
+      "wait": 0,
+      "verified": true,
+      "text": "It helps me to ..."
+    },
+    "cs-115": {
+      "file": "chunks",
+      "start": 80.23,
+      "end": 82.06,
+      "wait": 0,
+      "verified": true,
+      "text": "What do you mean?"
+    },
+    "cs-116": {
+      "file": "chunks",
+      "start": 84.33,
+      "end": 85.83,
+      "wait": 0,
+      "verified": true,
+      "text": "What is a ...?"
+    },
+    "cs-117": {
+      "file": "chunks",
+      "start": 88.24,
+      "end": 90.54,
+      "wait": 0,
+      "verified": true,
+      "text": "What does ... mean?"
+    },
+    "cs-118": {
+      "file": "chunks",
+      "start": 101.44,
+      "end": 103.29,
+      "wait": 0,
+      "verified": true,
+      "text": "a science club"
+    },
+    "cs-119": {
+      "file": "chunks",
+      "start": 105.67,
+      "end": 107.37,
+      "wait": 0,
+      "verified": true,
+      "text": "a dance club"
+    },
+    "cs-120": {
+      "file": "chunks",
+      "start": 109.6,
+      "end": 111.4,
+      "wait": 0,
+      "verified": true,
+      "text": "a football club"
+    },
+    "cs-121": {
+      "file": "chunks",
+      "start": 113.6,
+      "end": 115.3,
+      "wait": 0,
+      "verified": true,
+      "text": "a speech club"
+    },
+    "cs-122": {
+      "file": "chunks",
+      "start": 117.54,
+      "end": 121.12,
+      "wait": 0,
+      "verified": true,
+      "text": "have better writing and speaking skills"
+    },
+    "cs-123": {
+      "file": "chunks",
+      "start": 123.19,
+      "end": 124.89,
+      "wait": 0,
+      "verified": true,
+      "text": "try new things"
+    },
+    "cs-124": {
+      "file": "chunks",
+      "start": 127.5,
+      "end": 129.72,
+      "wait": 0,
+      "verified": true,
+      "text": "make more friends"
+    },
+    "cs-125": {
+      "file": "chunks",
+      "start": 131.78,
+      "end": 133.92,
+      "wait": 0,
+      "verified": true,
+      "text": "share my ideas"
+    },
+    "cs-126": {
+      "file": "chunks",
+      "start": 136.18,
+      "end": 138.81,
+      "wait": 0,
+      "verified": true,
+      "text": "grow taller and stronger"
+    },
+    "cs-127": {
+      "file": "chunks",
+      "start": 141.08,
+      "end": 142.63,
+      "wait": 0,
+      "verified": true,
+      "text": "a chance to ..."
+    },
+    "cs-128": {
+      "file": "chunks",
+      "start": 145.13,
+      "end": 147.18,
+      "wait": 0,
+      "verified": true,
+      "text": "make you look cool"
+    },
+    "cs-129": {
+      "file": "chunks",
+      "start": 149.79,
+      "end": 150.89,
+      "wait": 0,
+      "verified": true,
+      "text": "as well"
+    },
+    "cs-130": {
+      "file": "chunks",
+      "start": 153.5,
+      "end": 155.35,
+      "wait": 0,
+      "verified": true,
+      "text": "be good at it"
+    },
+    "cs-131": {
+      "file": "chunks",
+      "start": 157.68,
+      "end": 159.4,
+      "wait": 0,
+      "verified": true,
+      "text": "Any advice?"
+    },
+    "cs-132": {
+      "file": "chunks",
+      "start": 162.1,
+      "end": 163.93,
+      "wait": 0,
+      "verified": true,
+      "text": "Are you going to ...?"
+    },
+    "cs-133": {
+      "file": "chunks",
+      "start": 166.72,
+      "end": 168.22,
+      "wait": 0,
+      "verified": true,
+      "text": "Yes, I am."
+    },
+    "cs-134": {
+      "file": "chunks",
+      "start": 171.08,
+      "end": 173.87,
+      "wait": 0,
+      "verified": true,
+      "text": "Which club are you going to join?"
+    },
+    "cs-135": {
+      "file": "chunks",
+      "start": 176.3,
+      "end": 178.38,
+      "wait": 0,
+      "verified": true,
+      "text": "I'm going to join ..."
+    },
+    "cs-136": {
+      "file": "chunks",
+      "start": 180.26,
+      "end": 182.31,
+      "wait": 0,
+      "verified": true,
+      "text": "What about you?"
+    },
+    "cs-137": {
+      "file": "chunks",
+      "start": 183.96,
+      "end": 186.23,
+      "wait": 0,
+      "verified": true,
+      "text": "... club can help you ..."
+    },
+    "cs-138": {
+      "file": "chunks",
+      "start": 197.87,
+      "end": 199.64,
+      "wait": 0,
+      "verified": true,
+      "text": "lose the game"
+    },
+    "cs-139": {
+      "file": "chunks",
+      "start": 201.9,
+      "end": 203.63,
+      "wait": 0,
+      "verified": true,
+      "text": "so difficult"
+    },
+    "cs-140": {
+      "file": "chunks",
+      "start": 206.2,
+      "end": 207.44,
+      "wait": 0,
+      "verified": true,
+      "text": "give up"
+    },
+    "cs-141": {
+      "file": "chunks",
+      "start": 210.23,
+      "end": 211.83,
+      "wait": 0,
+      "verified": true,
+      "text": "study together"
+    },
+    "cs-142": {
+      "file": "chunks",
+      "start": 214.88,
+      "end": 216.43,
+      "wait": 0,
+      "verified": true,
+      "text": "get some food"
+    },
+    "cs-143": {
+      "file": "chunks",
+      "start": 219.65,
+      "end": 221.6,
+      "wait": 0,
+      "verified": true,
+      "text": "sorry to hear that"
+    },
+    "cs-144": {
+      "file": "chunks",
+      "start": 224.6,
+      "end": 226.35,
+      "wait": 0,
+      "verified": true,
+      "text": "from time to time"
+    },
+    "cs-145": {
+      "file": "chunks",
+      "start": 229.1,
+      "end": 230.3,
+      "wait": 0,
+      "verified": true,
+      "text": "hang out"
+    },
+    "cs-146": {
+      "file": "chunks",
+      "start": 233.3,
+      "end": 235,
+      "wait": 0,
+      "verified": true,
+      "text": "That must be hard."
+    },
+    "cs-147": {
+      "file": "chunks",
+      "start": 238.26,
+      "end": 240.61,
+      "wait": 0,
+      "verified": true,
+      "text": "I'm here if you want to talk."
+    },
+    "cs-148": {
+      "file": "chunks",
+      "start": 243.5,
+      "end": 245.4,
+      "wait": 0,
+      "verified": true,
+      "text": "I know how you feel."
+    },
+    "cs-149": {
+      "file": "chunks",
+      "start": 248.42,
+      "end": 250.67,
+      "wait": 0,
+      "verified": true,
+      "text": "It's okay to feel sad."
+    },
+    "cs-150": {
+      "file": "chunks",
+      "start": 253.94,
+      "end": 255.49,
+      "wait": 0,
+      "verified": true,
+      "text": "What's wrong?"
+    },
+    "cs-151": {
+      "file": "chunks",
+      "start": 258.22,
+      "end": 260.57,
+      "wait": 0,
+      "verified": true,
+      "text": "Do you want to talk about it?"
+    },
+    "cs-152": {
+      "file": "chunks",
+      "start": 263.06,
+      "end": 265.11,
+      "wait": 0,
+      "verified": true,
+      "text": "How are you feeling now?"
+    },
+    "cs-153": {
+      "file": "chunks",
+      "start": 268.12,
+      "end": 270.02,
+      "wait": 0,
+      "verified": true,
+      "text": "Is everything all right?"
+    },
+    "cs-154": {
+      "file": "chunks",
+      "start": 273.02,
+      "end": 274.95,
+      "wait": 0,
+      "verified": true,
+      "text": "Thanks for asking."
+    },
+    "cs-155": {
+      "file": "chunks",
+      "start": 277.42,
+      "end": 279.42,
+      "wait": 0,
+      "verified": true,
+      "text": "I feel better now."
+    },
+    "cs-156": {
+      "file": "chunks",
+      "start": 289.86,
+      "end": 291.16,
+      "wait": 0,
+      "verified": true,
+      "text": "heavy rain"
+    },
+    "cs-157": {
+      "file": "chunks",
+      "start": 294.45,
+      "end": 296.65,
+      "wait": 0,
+      "verified": true,
+      "text": "stay away from trees"
+    },
+    "cs-158": {
+      "file": "chunks",
+      "start": 299.53,
+      "end": 301.53,
+      "wait": 0,
+      "verified": true,
+      "text": "turn off the lights"
+    },
+    "cs-159": {
+      "file": "chunks",
+      "start": 304.56,
+      "end": 307.31,
+      "wait": 0,
+      "verified": true,
+      "text": "wear a colourful raincoat"
+    },
+    "cs-160": {
+      "file": "chunks",
+      "start": 310.34,
+      "end": 312.59,
+      "wait": 0,
+      "verified": true,
+      "text": "bring everything inside"
+    },
+    "cs-161": {
+      "file": "chunks",
+      "start": 315.64,
+      "end": 317.29,
+      "wait": 0,
+      "verified": true,
+      "text": "watch your step"
+    },
+    "cs-162": {
+      "file": "chunks",
+      "start": 320.27,
+      "end": 322,
+      "wait": 0,
+      "verified": true,
+      "text": "stay indoors"
+    },
+    "cs-163": {
+      "file": "chunks",
+      "start": 324.4,
+      "end": 326.17,
+      "wait": 0,
+      "verified": true,
+      "text": "keep safe"
+    },
+    "cs-164": {
+      "file": "chunks",
+      "start": 329.31,
+      "end": 330.91,
+      "wait": 0,
+      "verified": true,
+      "text": "What will you do?"
+    },
+    "cs-165": {
+      "file": "chunks",
+      "start": 334.04,
+      "end": 335.44,
+      "wait": 0,
+      "verified": true,
+      "text": "I will ..."
+    },
+    "cs-166": {
+      "file": "chunks",
+      "start": 338.5,
+      "end": 342.31,
+      "wait": 0,
+      "verified": true,
+      "text": "What should we do to keep safe at home?"
+    },
+    "cs-167": {
+      "file": "chunks",
+      "start": 345.74,
+      "end": 347.77,
+      "wait": 0,
+      "verified": true,
+      "text": "What about outdoors?"
+    },
+    "cs-168": {
+      "file": "chunks",
+      "start": 350.9,
+      "end": 358,
+      "wait": 0,
+      "verified": true,
+      "text": "A typhoon is coming/landing."
+    },
+    "cs-169": {
+      "file": "chunks",
+      "start": 361.25,
+      "end": 363.2,
+      "wait": 0,
+      "verified": true,
+      "text": "Please remember to ..."
+    },
+    "cs-170": {
+      "file": "chunks",
+      "start": 366.54,
+      "end": 368.14,
+      "wait": 0,
+      "verified": true,
+      "text": "... is better than ..."
+    },
+    "cs-171": {
+      "file": "chunks",
+      "start": 371.03,
+      "end": 372.28,
+      "wait": 0,
+      "verified": true,
+      "text": "Make sure ..."
+    },
+    "cs-172": {
+      "file": "chunks",
+      "start": 375.54,
+      "end": 377.39,
+      "wait": 0,
+      "verified": true,
+      "text": "If you happen to ..."
+    },
+    "cs-173": {
+      "file": "chunks",
+      "start": 380.63,
+      "end": 387.08,
+      "wait": 0,
+      "verified": true,
+      "text": "You'll need/want to ..."
+    },
+    "cs-174": {
+      "file": "chunks",
+      "start": 401.3,
+      "end": 403.55,
+      "wait": 0,
+      "verified": true,
+      "text": "ten degrees below zero"
+    },
+    "cs-175": {
+      "file": "chunks",
+      "start": 406.56,
+      "end": 408.72,
+      "wait": 0,
+      "verified": true,
+      "text": "a lot of clothes"
+    },
+    "cs-176": {
+      "file": "chunks",
+      "start": 411.12,
+      "end": 413.63,
+      "wait": 0,
+      "verified": true,
+      "text": "a pair of warm shoes"
+    },
+    "cs-177": {
+      "file": "chunks",
+      "start": 416.32,
+      "end": 426.01,
+      "wait": 0,
+      "verified": true,
+      "text": "It will be ... degree(s) on Friday."
+    },
+    "cs-178": {
+      "file": "chunks",
+      "start": 429.46,
+      "end": 433.01,
+      "wait": 0,
+      "verified": true,
+      "text": "I'll need warm clothes, such as ..."
+    },
+    "cs-179": {
+      "file": "chunks",
+      "start": 436,
+      "end": 438.9,
+      "wait": 0,
+      "verified": true,
+      "text": "You'd better take ... with you."
+    },
+    "cs-180": {
+      "file": "chunks",
+      "start": 441.51,
+      "end": 442.76,
+      "wait": 0,
+      "verified": true,
+      "text": "Will I need ...?"
+    },
+    "cs-181": {
+      "file": "chunks",
+      "start": 445.76,
+      "end": 451.31,
+      "wait": 0,
+      "verified": true,
+      "text": "Yes, you will. / No, you won't."
+    },
+    "cs-182": {
+      "file": "chunks",
+      "start": 453.96,
+      "end": 458.93,
+      "wait": 0,
+      "verified": true,
+      "text": "Hello, this is ... May I speak to ...?"
+    },
+    "cs-183": {
+      "file": "chunks",
+      "start": 462.14,
+      "end": 464.19,
+      "wait": 0,
+      "verified": true,
+      "text": "Hey, it's ..."
+    },
+    "cs-184": {
+      "file": "chunks",
+      "start": 466.94,
+      "end": 469.74,
+      "wait": 0,
+      "verified": true,
+      "text": "Hey, ... How are you?"
+    },
+    "cs-185": {
+      "file": "chunks",
+      "start": 472.7,
+      "end": 474.4,
+      "wait": 0,
+      "verified": true,
+      "text": "I'm calling to ask ..."
+    },
+    "cs-186": {
+      "file": "chunks",
+      "start": 477.5,
+      "end": 481.24,
+      "wait": 0,
+      "verified": true,
+      "text": "I'm good. Oh, for that ..."
+    },
+    "cs-187": {
+      "file": "chunks",
+      "start": 491.88,
+      "end": 494.33,
+      "wait": 0,
+      "verified": true,
+      "text": "go on a spacewalk"
+    },
+    "cs-188": {
+      "file": "chunks",
+      "start": 497.18,
+      "end": 499.28,
+      "wait": 0,
+      "verified": true,
+      "text": "watch the sunrise"
+    },
+    "cs-189": {
+      "file": "chunks",
+      "start": 502.32,
+      "end": 504.82,
+      "wait": 0,
+      "verified": true,
+      "text": "work with a space robot"
+    },
+    "cs-190": {
+      "file": "chunks",
+      "start": 507.83,
+      "end": 510.08,
+      "wait": 0,
+      "verified": true,
+      "text": "talk to astronauts"
+    },
+    "cs-191": {
+      "file": "chunks",
+      "start": 513.07,
+      "end": 515.82,
+      "wait": 0,
+      "verified": true,
+      "text": "try space food and drinks"
+    },
+    "cs-192": {
+      "file": "chunks",
+      "start": 518.84,
+      "end": 520.89,
+      "wait": 0,
+      "verified": true,
+      "text": "visit the space farm"
+    },
+    "cs-193": {
+      "file": "chunks",
+      "start": 524.2,
+      "end": 525.85,
+      "wait": 0,
+      "verified": true,
+      "text": "a space trip"
+    },
+    "cs-194": {
+      "file": "chunks",
+      "start": 529.02,
+      "end": 531.37,
+      "wait": 0,
+      "verified": true,
+      "text": "the moon and the stars"
+    },
+    "cs-195": {
+      "file": "chunks",
+      "start": 534.48,
+      "end": 537.71,
+      "wait": 0,
+      "verified": true,
+      "text": "the difference between ... and ..."
+    },
+    "cs-196": {
+      "file": "chunks",
+      "start": 540.9,
+      "end": 542.25,
+      "wait": 0,
+      "verified": true,
+      "text": "check in"
+    },
+    "cs-197": {
+      "file": "chunks",
+      "start": 545.7,
+      "end": 547.8,
+      "wait": 0,
+      "verified": true,
+      "text": "take photos of Earth"
+    },
+    "cs-198": {
+      "file": "chunks",
+      "start": 551.96,
+      "end": 554.85,
+      "wait": 0,
+      "verified": true,
+      "text": "take a ride on a spaceship"
+    },
+    "cs-199": {
+      "file": "chunks",
+      "start": 557.84,
+      "end": 560.32,
+      "wait": 0,
+      "verified": true,
+      "text": "live like an astronaut"
+    },
+    "cs-200": {
+      "file": "chunks",
+      "start": 563.7,
+      "end": 565.07,
+      "wait": 0,
+      "verified": true,
+      "text": "You'll see ..."
+    },
+    "cs-201": {
+      "file": "chunks",
+      "start": 568.18,
+      "end": 569.63,
+      "wait": 0,
+      "verified": true,
+      "text": "You'll get to ..."
+    },
+    "cs-202": {
+      "file": "chunks",
+      "start": 572.88,
+      "end": 573.98,
+      "wait": 0,
+      "verified": true,
+      "text": "You can ..."
+    },
+    "cs-203": {
+      "file": "chunks",
+      "start": 577.75,
+      "end": 583.28,
+      "wait": 0,
+      "verified": true,
+      "text": "We can ... (in) ... However, we can't do that (in) ..."
+    },
+    "cs-204": {
+      "file": "chunks",
+      "start": 596.84,
+      "end": 609.15,
+      "wait": 0,
+      "verified": true,
+      "text": "We can ... both (in) ... and (in) ..."
+    },
+    "cs-205": {
+      "file": "chunks",
+      "start": 620.47,
+      "end": 622.72,
+      "wait": 0,
+      "verified": true,
+      "text": "make a bird feeder"
+    },
+    "cs-206": {
+      "file": "chunks",
+      "start": 625.8,
+      "end": 627.93,
+      "wait": 0,
+      "verified": true,
+      "text": "draw cutting lines"
+    },
+    "cs-207": {
+      "file": "chunks",
+      "start": 630.92,
+      "end": 633.02,
+      "wait": 0,
+      "verified": true,
+      "text": "put food inside"
+    },
+    "cs-208": {
+      "file": "chunks",
+      "start": 636.3,
+      "end": 638.8,
+      "wait": 0,
+      "verified": true,
+      "text": "place it in a tree"
+    },
+    "cs-209": {
+      "file": "chunks",
+      "start": 642.37,
+      "end": 644.65,
+      "wait": 0,
+      "verified": true,
+      "text": "cut along the lines"
+    },
+    "cs-210": {
+      "file": "chunks",
+      "start": 647.41,
+      "end": 649.66,
+      "wait": 0,
+      "verified": true,
+      "text": "a used plastic bottle"
+    },
+    "cs-211": {
+      "file": "chunks",
+      "start": 653.18,
+      "end": 655.13,
+      "wait": 0,
+      "verified": true,
+      "text": "keep food dry"
+    },
+    "cs-212": {
+      "file": "chunks",
+      "start": 658.79,
+      "end": 661.39,
+      "wait": 0,
+      "verified": true,
+      "text": "stay still on windy days"
+    },
+    "cs-213": {
+      "file": "chunks",
+      "start": 664.38,
+      "end": 665.98,
+      "wait": 0,
+      "verified": true,
+      "text": "last for weeks"
+    },
+    "cs-214": {
+      "file": "chunks",
+      "start": 669.46,
+      "end": 671.2,
+      "wait": 0,
+      "verified": true,
+      "text": "I will first ..."
+    },
+    "cs-215": {
+      "file": "chunks",
+      "start": 674,
+      "end": 676.4,
+      "wait": 0,
+      "verified": true,
+      "text": "Next, I will need to ..."
+    },
+    "cs-216": {
+      "file": "chunks",
+      "start": 679.68,
+      "end": 681.63,
+      "wait": 0,
+      "verified": true,
+      "text": "Then, I'll just ..."
+    },
+    "cs-217": {
+      "file": "chunks",
+      "start": 684.82,
+      "end": 685.82,
+      "wait": 0,
+      "verified": true,
+      "text": "Finally, ..."
+    },
+    "cs-218": {
+      "file": "chunks",
+      "start": 688.61,
+      "end": 691.69,
+      "wait": 0,
+      "verified": true,
+      "text": "What do you think of this bird feeder?"
+    },
+    "cs-219": {
+      "file": "chunks",
+      "start": 699.67,
+      "end": 701.17,
+      "wait": 0,
+      "verified": true,
+      "text": "watch out for ..."
+    },
+    "cs-220": {
+      "file": "chunks",
+      "start": 705.02,
+      "end": 707.5,
+      "wait": 0,
+      "verified": true,
+      "text": "find an old potato"
+    },
+    "cs-221": {
+      "file": "chunks",
+      "start": 710.56,
+      "end": 712.96,
+      "wait": 0,
+      "verified": true,
+      "text": "put it into the soil"
+    },
+    "cs-222": {
+      "file": "chunks",
+      "start": 716.06,
+      "end": 717.99,
+      "wait": 0,
+      "verified": true,
+      "text": "water the plant"
+    },
+    "cs-223": {
+      "file": "chunks",
+      "start": 721.34,
+      "end": 723.74,
+      "wait": 0,
+      "verified": true,
+      "text": "put it under the sunlight"
+    },
+    "cs-224": {
+      "file": "chunks",
+      "start": 726.96,
+      "end": 728.92,
+      "wait": 0,
+      "verified": true,
+      "text": "cut it in half"
+    },
+    "cs-225": {
+      "file": "chunks",
+      "start": 731.97,
+      "end": 733.99,
+      "wait": 0,
+      "verified": true,
+      "text": "look for the eyes"
+    },
+    "cs-226": {
+      "file": "chunks",
+      "start": 737.12,
+      "end": 738.89,
+      "wait": 0,
+      "verified": true,
+      "text": "a plastic bag"
+    },
+    "cs-227": {
+      "file": "chunks",
+      "start": 742.62,
+      "end": 744.42,
+      "wait": 0,
+      "verified": true,
+      "text": "a glass bottle"
+    }
+  }
+}
